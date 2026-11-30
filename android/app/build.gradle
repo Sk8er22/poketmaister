@@ -77,13 +77,13 @@ android {
     productFlavors {
         qa {
             dimension "app"
-            manifestPlaceholders.applicationLabel = "Poketmaister QA"
+            manifestPlaceholders.applicationLabel = "Pocketmaister QA"
 
             applicationIdSuffix ".qa"
         }
         production {
             dimension "app"
-            manifestPlaceholders.applicationLabel = "Poketmaister"
+            manifestPlaceholders.applicationLabel = "Pocketmaister"
 
         }
     }

@@ -1,14 +1,14 @@
-POKETMAISTER
+POCKETMAISTER
 ============
 
-Poketmaister offers free guided practice for families in communities with
+Pocketmaister offers free guided practice for families in communities with
 limited access to tutors. It combines activities and progress tracking across
 chess, checkers, maths, English, logic, geography and physics. The optional
 on-device tutor depends on device and model availability; not every device can
 run it. Progress is stored locally per account. Firebase Authentication is
 required to sign in.
 
-Public demo: https://poketmaister.com/
+Public demo: https://pocketmaister.com/
 Fallback: https://poketmaister.netlify.app/
 
 The source is provided under Apache-2.0. See LICENSE and NOTICE for project and

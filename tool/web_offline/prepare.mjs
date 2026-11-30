@@ -37,7 +37,7 @@ export async function prepareOfflineBuild(root) {
 
   const bootstrapPath = resolve(root, 'flutter_bootstrap.js');
   const sourceBootstrap = await readFile(bootstrapPath, 'utf8');
-  if (!bootstrapMarker.test(sourceBootstrap)) throw new Error('Poketmaister bootstrap not found.');
+  if (!bootstrapMarker.test(sourceBootstrap)) throw new Error('Pocketmaister bootstrap not found.');
   const bootstrap = sourceBootstrap.replace(bootstrapMarker, '/* POKETMAISTER_OFFLINE */ true');
   const paths = [...required, ...assets, ...icons].sort();
   const files = await Promise.all(paths.map(async (path) => [
@@ -56,5 +56,5 @@ export async function prepareOfflineBuild(root) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const release = await prepareOfflineBuild(resolve(process.argv[2] ?? 'build/web'));
-  console.log(`Prepared ${release.files.length} offline assets for Poketmaister.`);
+  console.log(`Prepared ${release.files.length} offline assets for Pocketmaister.`);
 }
