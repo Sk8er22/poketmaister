@@ -1,0 +1,8 @@
+arb-dir: lib/app/l10n
+template-arb-file: app_en.arb
+output-localization-file: strings.dart
+output-class: Strings
+output-dir: lib/app/l10n
+header: |
+  // The Flutter l10n generator emits legacy compatibility delegates.
+  // ignore_for_file: deprecated_member_use

@@ -1,0 +1,2328 @@
+{
+  "appTitle": "Poketmaister",
+  "@appTitle": {
+    "description": "Title shown in the app bar of the main screen"
+  },
+  "bottomNavigationArticles": "Articles",
+  "@bottomNavigationArticles": {
+    "description": "Label of the bottom navigation tab that shows the articles list"
+  },
+  "bottomNavigationBlank": "Blank",
+  "@bottomNavigationBlank": {
+    "description": "Label of the bottom navigation tab that shows the blank page"
+  },
+  "dialogAppUpdateTitle": "Update Available",
+  "@dialogAppUpdateTitle": {
+    "description": "Title for the app update dialog"
+  },
+  "dialogAppUpdateDescription": "A new version of Poketmaister is available. Please update now.",
+  "@dialogAppUpdateDescription": {
+    "description": "Description for the app update dialog"
+  },
+  "dialogAppUpdateConfirmationButton": "Update",
+  "@dialogAppUpdateConfirmationButton": {
+    "description": "Button to confirm the app update"
+  },
+  "dialogAppUpdateDismissButton": "Not Now",
+  "@dialogAppUpdateDismissButton": {
+    "description": "Button to dismiss the app update"
+  },
+  "defaultErrorMessage": "Woops something went wrong, please try again later.",
+  "@defaultErrorMessage": {
+    "description": "Default error text for an unknown error"
+  },
+  "defaultErrorPageDescription": "Let's help get you back",
+  "@defaultErrorPageDescription": {
+    "description": "Text for an unexpected error"
+  },
+  "defaultEmptyPageTitle": "Nothing to see here",
+  "@defaultEmptyPageTitle": {
+    "description": "Text for an unexpected empty page"
+  },
+  "defaultEmptyPageDescription": "It seems this page has no content...",
+  "@defaultEmptyPageDescription": {
+    "description": "Text for an unexpected empty page"
+  },
+  "defaultNoInternetPageTitle": "Whoops!",
+  "@defaultNoInternetPageTitle": {
+    "description": "Text for a page that failed to load due to no internet connection"
+  },
+  "defaultNoInternetPageDescription": "Slow or no internet connection.\nPlease check your internet settings.",
+  "@defaultNoInternetPageDescription": {
+    "description": "Text for a page that failed to load due to no internet connection"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Generic title for an error"
+  },
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Text for a button that refreshes the page"
+  },
+  "back": "Go Back",
+  "@back": {
+    "description": "Text for a button that takes the user back to the previous page"
+  },
+  "networkErrorNotFound": "Not found",
+  "@networkErrorNotFound": {
+    "description": "Error message for item not found on the server"
+  },
+  "networkErrorNoInternet": "No Internet Connection\nPlease check your internet settings.",
+  "@networkErrorNoInternet": {
+    "description": "Error message for no internet connection"
+  },
+  "networkErrorBadInternet": "Slow or no internet connection\nPlease check your connection and try again.",
+  "@networkErrorBadInternet": {
+    "description": "Error message for weak or limited internet connection"
+  },
+  "networkErrorServerTimeout": "The server is taking too long to respond.\nPlease try again later.",
+  "@networkErrorServerTimeout": {
+    "description": "Error message for when the server is overloaded"
+  },
+  "networkErrorBadCertificate": "The server certificate is invalid.\nPlease try again later.",
+  "@networkErrorBadCertificate": {
+    "description": "Error message caused by an incorrect server certificate"
+  },
+  "loggedOutAlertTitle": "You have been logged out",
+  "@loggedOutAlertTitle": {
+    "description": "Alert title for a forced logout"
+  },
+  "loggedOutAlertDescription": "Please login again with your credentials",
+  "@loggedOutAlertDescription": {
+    "description": "Alert description for a forced logout"
+  },
+  "alertMessagePushNotificationPermanentlyDenied": "Push notifications disabled. You can always enable them in your device settings.",
+  "@alertMessagePushNotificationPermanentlyDenied": {
+    "description": "Alert message when push notifications are permanently disabled"
+  },
+  "openSettingsButton": "Open Settings",
+  "@openSettingsButton": {
+    "description": "Button to open the device's app settings"
+  },
+  "pushNotificationDeeplinkButton": "View",
+  "@pushNotificationDeeplinkButton": {
+    "description": "Button to open a push notification deeplink when the app is foregrounded"
+  },
+  "passwordField": "Password",
+  "@passwordField": {
+    "description": "Label for a password field"
+  },
+  "profileLegalLicenses": "Third Party Notices",
+  "@profileLegalLicenses": {
+    "description": "Profile item that navigates to 3rd party licenses screen"
+  },
+  "webViewOpenInNewTabButton": "Open in a new tab",
+  "@webViewOpenInNewTabButton": {
+    "description": "Button shown on web, where web pages cannot be embedded in the app, to open the page in a new browser tab"
+  },
+  "poketmaister": "Poketmaister",
+  "welcomeTitle": "Your next move starts here",
+  "welcomeBody": "Meet Poketmaister, your tiny guide to big ideas.",
+  "signIn": "Sign in",
+  "createAccount": "Create account",
+  "username": "Username",
+  "password": "Password",
+  "passwordHint": "At least 8 characters",
+  "localNotice": "Your account stays on this device.",
+  "invalidCredentials": "Username or password is incorrect.",
+  "usernameTaken": "That username is already taken.",
+  "invalidInput": "Enter a username and a password of at least 8 characters.",
+  "storageError": "Your change could not be saved. Try again.",
+  "tutorialOneTitle": "Meet your professors",
+  "tutorialOneBody": "Pick a professor for board games, math, English, logic, geography, or physics.",
+  "tutorialTwoTitle": "Try it, then talk it through",
+  "tutorialTwoBody": "Make a move or solve a problem. Add a board or exercise to Chat and keep playing there.",
+  "tutorialThreeTitle": "Make it yours",
+  "tutorialThreeBody": "Enable on-device AI to talk with a professor or personalize Home. Your conversations stay on this device.",
+  "next": "Next",
+  "letsPlay": "Let’s play",
+  "signOut": "Sign out",
+  "useLightTheme": "Use light theme",
+  "useDarkTheme": "Use dark theme",
+  "studioSettings": "Settings",
+  "modelChecking": "Preparing the on-device model…",
+  "modelUnchecked": "The on-device coach is off.",
+  "modelConnected": "The on-device coach is ready.",
+  "modelUnavailable": "The model is unavailable. Check that this device supports on-device AI and has it enabled.",
+  "tabHome": "Home",
+  "tabBoard": "Board",
+  "tabChat": "Chat",
+  "studioGreeting": "Hi, {name}.",
+  "@studioGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "studioIntro": "Choose a tutor to open a practice conversation.",
+  "openBoard": "Open board",
+  "resumeMatch": "Resume match",
+  "personalizeHome": "Home chat",
+  "personalizeHomeBody": "Ask a question about your subject or personalize your Home.",
+  "boardTileBody": "Play a practice game or enter both sides.",
+  "coachTitle": "Chess coach",
+  "coachTileBody": "Talk through the current position.",
+  "movesTitle": "Moves",
+  "noMoves": "No moves yet.",
+  "sideWhite": "White",
+  "sideBlack": "Black",
+  "pieceKing": "King",
+  "pieceQueen": "Queen",
+  "pieceRook": "Rook",
+  "pieceBishop": "Bishop",
+  "pieceKnight": "Knight",
+  "piecePawn": "Pawn",
+  "boardSquare": "{square}, {side}, {piece}",
+  "@boardSquare": {
+    "placeholders": {
+      "square": {
+        "type": "String"
+      },
+      "side": {
+        "type": "String"
+      },
+      "piece": {
+        "type": "String"
+      }
+    }
+  },
+  "boardPromote": "Choose a promotion",
+  "boardWinner": "Checkmate. {side} wins.",
+  "@boardWinner": {
+    "placeholders": {
+      "side": {
+        "type": "String"
+      }
+    }
+  },
+  "boardDraw": "Draw",
+  "boardCheck": "{side} in check",
+  "@boardCheck": {
+    "placeholders": {
+      "side": {
+        "type": "String"
+      }
+    }
+  },
+  "boardTurn": "{side} to move",
+  "@boardTurn": {
+    "placeholders": {
+      "side": {
+        "type": "String"
+      }
+    }
+  },
+  "boardUndo": "Undo move",
+  "boardFlip": "Flip board",
+  "boardNew": "New game",
+  "newMatchStarted": "A new match has started.",
+  "practiceMode": "Play the practice engine",
+  "practiceModeBody": "You play White against a local opponent.",
+  "twoPlayerMode": "Play both sides",
+  "twoPlayerModeBody": "Play together or enter a match for analysis.",
+  "liveCoach": "Live coach",
+  "analysisReady": "Ask for a hint about the current position.",
+  "analyzePosition": "Analyze position",
+  "reviewMatch": "Review match",
+  "reviewMatchPrompt": "Review my match and give me one thing to practice.",
+  "playSuggestion": "Play {move}",
+  "@playSuggestion": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "matchChatBody": "Ask about the position, add a playable board, or enter a move with /move.",
+  "addPracticeToChat": "Add practice to chat",
+  "homeChatHint": "Ask a question or change your Home…",
+  "homeNameUpdated": "Your app bar now shows {name}.",
+  "@homeNameUpdated": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeCardsUpdated": "Your Home cards are ordered {cards}.",
+  "@homeCardsUpdated": {
+    "placeholders": {
+      "cards": {
+        "type": "String"
+      }
+    }
+  },
+  "homeCardsHidden": "All Home cards are hidden.",
+  "homeCoachCard": "Coach",
+  "homeAlreadySet": "Home already matches your request.",
+  "homeLiveOn": "Live coaching is on.",
+  "homeLiveOff": "Live coaching is off.",
+  "homeThemeLight": "Light theme is on.",
+  "homeThemeDark": "Dark theme is on.",
+  "homeThemeSystem": "Your theme follows the device settings.",
+  "matchChatHint": "Ask about the match…",
+  "exampleName": "Set my app bar name to Alex",
+  "exampleReorder": "Put the moves card first",
+  "exampleHide": "Hide the coach card",
+  "exampleDarkAppearance": "Use dark mode",
+  "exampleLightAppearance": "Use light mode",
+  "newerAppearance": "A newer theme choice took priority.",
+  "exampleNextMove": "What should I play next?",
+  "examplePlan": "What is the plan here?",
+  "examplePlayMove": "/move e4",
+  "kingThinking": "Thinking…",
+  "chatSend": "Send message",
+  "matchOlderPosition": "This advice is for an earlier step.",
+  "matchLegalMove": "That move is legal in this position.",
+  "matchIllegalMove": "That move isn’t legal. Check the current board and use its move notation.",
+  "matchMovePlayed": "Move played.",
+  "topicChess": "Chess",
+  "topicDamas": "Damas",
+  "topicMath": "Basic Math",
+  "topicEnglish": "Everyday English",
+  "topicLogic": "Logic",
+  "topicGeography": "Geography",
+  "topicPhysics": "Everyday Physics",
+  "lessonOpenPractice": "Start practice",
+  "lessonPracticeBody": "Answer short questions and learn why each answer works.",
+  "lessonChatHint": "Ask about this subject…",
+  "lessonEnglishExample": "When do I use much or many?",
+  "lessonLogicExample": "If the ground is wet, does that prove it rained?",
+  "lessonGeographyExample": "What does 20° S mean on a map?",
+  "lessonPhysicsExample": "Can an object move if the net force is zero?",
+  "lessonPracticeInChat": "Open a practice card in this chat.",
+  "lessonCorrect": "Correct",
+  "topicalQuizInstruction": "Complete each statement. The on-device model wrote these statements. Check unfamiliar facts against your course material.",
+  "lessonIncorrect": "Not quite",
+  "lessonNextQuestion": "Next question",
+  "lessonRestartPractice": "Start again",
+  "lessonQuestionProgress": "{current} of {total}",
+  "@lessonQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonNoActivity": "No questions answered yet.",
+  "lessonActivity": "{correct} correct out of {total} answered",
+  "@lessonActivity": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tabPractice": "Practice",
+  "openDamas": "Open Damas board",
+  "openMath": "Start math practice",
+  "resumeMath": "Resume math practice",
+  "damasTileBody": "Play Spanish draughts against the practice engine or with a friend.",
+  "mathTileBody": "Practice addition, subtraction, multiplication, and division.",
+  "topicCoach": "{topic} coach",
+  "@topicCoach": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "topicCoachTileBody": "Ask about your current practice.",
+  "progressTitle": "Progress",
+  "mathProgress": "Solved {solved} · Attempts {attempts}",
+  "@mathProgress": {
+    "placeholders": {
+      "solved": {
+        "type": "int"
+      },
+      "attempts": {
+        "type": "int"
+      }
+    }
+  },
+  "damasChatBody": "Ask about the Damas board, captures, or rules.",
+  "mathChatBody": "Ask for a hint or a worked example for your current problem.",
+  "damasChatHint": "Ask about Damas…",
+  "mathChatHint": "Ask about this problem…",
+  "damasExample": "What captures are available?",
+  "damasRulesExample": "How does a dama move?",
+  "damasUnrecordedMove": "That move isn't in the current match record.",
+  "damasRecordedMove": "Move {moveNumber} · {path}",
+  "@damasRecordedMove": {
+    "placeholders": {
+      "moveNumber": {
+        "type": "int"
+      },
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "damasRecordedCapture": "Captured on {squares}.",
+  "@damasRecordedCapture": {
+    "placeholders": {
+      "squares": {
+        "type": "String"
+      }
+    }
+  },
+  "damasRecordedQuiet": "No pieces were captured.",
+  "damasRecordedLanding": "Landed on {square}.",
+  "@damasRecordedLanding": {
+    "placeholders": {
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "damasCoachQuiet": "Move to {square} without capturing.",
+  "@damasCoachQuiet": {
+    "placeholders": {
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "damasCoachCapture": "{count, plural, one {This move captures one piece.} other {This move captures {count} pieces.}}",
+  "@damasCoachCapture": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "damasCoachPromotion": "It also promotes your piece to a king.",
+  "damasCoachWin": "{side} wins. The other side has no legal move.",
+  "@damasCoachWin": {
+    "placeholders": {
+      "side": {
+        "type": "String"
+      }
+    }
+  },
+  "mathDivisionByZero": "Division by zero is undefined.",
+  "mathExample": "Give me a hint without the answer.",
+  "mathExplainExample": "Show me a similar example.",
+  "mathHintReady": "Get a hint for the problem on screen.",
+  "mathHintTitle": "Get a hint",
+  "modelDeviceBody": "The coach runs on this device. You can practice while the system model is unavailable or downloading.",
+  "modelEnable": "Enable on-device AI",
+  "modelAvailable": "The model is available. Enable it to start coaching.",
+  "modelDownloadRequired": "Connect to the internet to download the model for first use.",
+  "modelDownloading": "The on-device model is downloading. You can keep practicing.",
+  "modelDownload": "Download on-device AI",
+  "modelRetry": "Check model status",
+  "modelAppleDisabled": "Turn on Apple Intelligence in Settings to use the coach.",
+  "modelAppleWaiting": "Apple Intelligence is preparing its model. Check again when it is ready.",
+  "modelWebUnavailable": "On-device AI needs a supported desktop version of Chrome and a compatible device.",
+  "modelConfigurationRequired": "This build needs Firebase app and App Check configuration.",
+  "modelNotEnabled": "The coach needs an available on-device model. You can keep practicing.",
+  "modelReplyFailed": "The coach couldn’t answer. Try asking a shorter question.",
+  "firebaseEmail": "Email",
+  "firebaseNotice": "Sign in to your account. Chats and AI replies stay on this device.",
+  "firebaseInvalidCredentials": "Email or password is incorrect.",
+  "firebaseEmailTaken": "An account already uses that email. Sign in or reset your password.",
+  "firebaseInvalidInput": "Check the email address and password, then try again.",
+  "firebaseAccessError": "Sign-in service unavailable. Check your connection and try again.",
+  "firebasePasswordReset": "Reset password",
+  "firebaseResetSent": "If an account uses this email, a password reset link will arrive shortly.",
+  "firebaseGoogle": "Continue with Google",
+  "firebaseApple": "Continue with Apple",
+  "workbenchPrompt": "Which choices are you still considering?",
+  "workbenchInstruction": "Tap a choice to set it aside. Tap again to bring it back. This does not submit an answer.",
+  "workbenchKept": "Still considering",
+  "workbenchAside": "Set aside",
+  "lessonReturnQuestions": "Back to my exercise",
+  "lessonHideHelp": "Hide question help",
+  "lessonExploreQuestion": "Explore this question",
+  "lessonExploreFallback": "Look for clues in the question and compare the choices.",
+  "questionCancelForces": "Slide to cancel equal pushes on both sides.",
+  "questionTraceMap": "Trace the route one centimetre at a time.",
+  "questionTraceJourney": "Move through time to trace the journey at a steady pace.",
+  "questionExtraExample": "Try a separate example",
+  "lessonCheckAnswer": "Check answer",
+  "lessonYourAnswer": "Choose your answer",
+  "lessonExampleNotice": "Try this example to explore the idea. Its numbers may differ from your question.",
+  "lessonMoreTools": "More learning tools",
+  "lessonDrillTab": "Questions",
+  "lessonExploreTab": "Explore",
+  "importDeviceProfile": "Import a previous device profile",
+  "importProfileInstructions": "Enter the username and password you used on this device to restore your chats and progress.",
+  "importProfileAction": "Import profile",
+  "importProfileDone": "Your device profile is ready.",
+  "practiceConversation": "Coach conversation",
+  "practiceContinueInChat": "Continue in chat",
+  "practiceCoachReady": "Try the activity or ask a question.",
+  "lessonWelcome": "Pick an answer and I’ll explain it. Explore the question for help along the way.",
+  "lessonQuizSelected": "Back to the quiz",
+  "lessonExploreSelected": "Open the lab",
+  "lessonRoundStarted": "Start the next quiz",
+  "lessonRoundComplete": "Nice work. You finished the round!",
+  "lessonRoundScore": "{correct} of {total} answers correct",
+  "lessonNewQuiz": "Start next quiz",
+  "@lessonRoundScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonScoreTitle": "Quiz complete",
+  "lessonHintRequest": "Give me one hint for what I’m working on.",
+  "lessonActivityChanged": "This reply is about the previous activity.",
+  "sessionConversation": "Conversation",
+  "sessionFocusActivity": "Focus activity",
+  "sessionHomeContext": "Home chat topic",
+  "sessionAskCoach": "Ask your professor…",
+  "sessionOpenChess": "Look at the position and pick a piece to see where it can move. Play a move or ask me what to look for.",
+  "sessionOpenDamas": "Select a piece and look for a capture. The board highlights the legal routes. Play a move or ask me why a capture is required.",
+  "sessionOpenMath": "Try the problem on the card. For addition and subtraction, use the number line to count the steps. I’ll check your answer here.",
+  "sessionOpenEnglish": "Build an English sentence from the chips. Keep the subject, verb and object together, with time at the beginning or end. Tap Check and I’ll explain how it reads.",
+  "sessionOpenLogic": "Find the rule linking the numbers on the card. Pick what comes next and I’ll explain what fits.",
+  "sessionOpenGeography": "The route on this map measures 4 cm. Change the scale and see how the real distance changes.",
+  "sessionOpenPhysics": "This race is 100 metres. Set a speed and start, or step forward one second at a time. We can compare the distance and time as you go.",
+  "sessionOpenQuiz": "Choose an answer on the card. I’ll explain the reasoning, and you can ask for a hint whenever you need one.",
+  "sessionUndo": "Undid {moves}. The board now shows the earlier position.",
+  "@sessionUndo": {
+    "placeholders": {
+      "moves": {
+        "type": "String"
+      }
+    }
+  },
+  "visualMotion": "Motion track",
+  "visualForce": "Forces",
+  "visualHeat": "Heat flow",
+  "visualMapScale": "Map scale",
+  "visualLatitude": "Latitude",
+  "visualSentence": "Sentence builder",
+  "practiceMathInstruction": "Calculate the result and check your answer.",
+  "practicePatternInstruction": "Find the rule, then choose the next number.",
+  "visualPattern": "Pattern puzzle",
+  "visualNumberLine": "Number line",
+  "openCoachVisual": "Show {name}",
+  "@openCoachVisual": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "coachHighlightLeftForce": "Left force arrow",
+  "coachHighlightRightForce": "Right force arrow",
+  "coachHighlightNetForce": "Net force",
+  "coachHighlightLeftHeatBlock": "Left temperature block",
+  "coachHighlightRightHeatBlock": "Right temperature block",
+  "coachHighlightHeatTransfer": "Heat transfer arrow",
+  "coachHighlightEquator": "Equator line",
+  "coachHighlightLatitudeMarker": "Latitude point",
+  "coachHighlighted": "Highlighted: {name}",
+  "@coachHighlighted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveAfter": "After {lastMove}, {side} is to move.",
+  "@chessLiveAfter": {
+    "placeholders": {
+      "lastMove": {
+        "type": "String"
+      },
+      "side": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveCheck": "{move} gets the king out of check.",
+  "@chessLiveCheck": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveMate": "{move} gives checkmate.",
+  "@chessLiveMate": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveCapture": "Consider {move} to capture on {square}.",
+  "@chessLiveCapture": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveCastle": "Consider {move} to castle and bring the rook into play.",
+  "@chessLiveCastle": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveGivesCheck": "Consider {move}, which gives check.",
+  "@chessLiveGivesCheck": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveCenter": "Consider {move} to occupy the center on {square}.",
+  "@chessLiveCenter": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveTry": "Consider {move}, from {fromSquare} to {toSquare}. Check what your opponent can do next.",
+  "@chessLiveTry": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "fromSquare": {
+        "type": "String"
+      },
+      "toSquare": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveExchange": "You played {playerMove}. Your opponent replied with {opponentMove}.",
+  "@chessLiveExchange": {
+    "placeholders": {
+      "playerMove": {
+        "type": "String"
+      },
+      "opponentMove": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLivePromote": "{move} promotes the pawn on {square}.",
+  "@chessLivePromote": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "chessLiveDevelop": "Consider {move} to develop the piece off the back rank onto {square}.",
+  "@chessLiveDevelop": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "tutorNewExercise": "New exercise",
+  "tutorNewExerciseReady": "Your new exercise is ready in Practice.",
+  "tutorResumeMatch": "Resume original match",
+  "labSentenceOrderHint": "Keep the subject, verb and object together. Put the time phrase first or last. Tap a chosen tile to remove it.",
+  "labSentenceVerified": "Correct. You built “{sentence}” with every word in order.",
+  "@labSentenceVerified": {
+    "placeholders": {
+      "sentence": {
+        "type": "String"
+      }
+    }
+  },
+  "englishReasonGoBase": "“Go” lacks the third-person singular ending needed with “she”.",
+  "englishReasonGoing": "“Going” requires a form of “be” for the continuous tense; the everyday routine uses the present simple.",
+  "englishReasonWarm": "“Warm” describes a fairly high temperature, rather than the opposite of hot.",
+  "englishReasonBright": "“Bright” describes light, not temperature.",
+  "englishReasonArticleA": "“A” precedes a consonant sound; “elephant” starts with a vowel sound.",
+  "englishReasonArticleThe": "“The” identifies a particular elephant; the exercise asks for the indefinite article.",
+  "englishReasonArticleSome": "“Some” does not fit the singular countable noun “elephant” here.",
+  "englishReasonPastPlay": "“Play” is present tense, but “yesterday” locates this completed action in the past.",
+  "englishReasonFuturePlay": "“Will play” describes the future and conflicts with “yesterday”.",
+  "englishReasonImperative": "This is a direct command; the question asks for a more polite request.",
+  "englishReasonBookshop": "A bookshop sells books; the question asks where books are borrowed.",
+  "englishReasonStationery": "A stationery shop sells writing supplies, rather than lending books.",
+  "englishReasonMany": "“How many” asks for a count, not a price.",
+  "englishReasonOld": "“How old” asks about age, not price.",
+  "englishReasonAgeHave": "English uses a form of “be”, rather than “have”, to state age.",
+  "englishReasonAgeDo": "“Do” does not express age; English uses a form of “be”.",
+  "englishReasonPluralIs": "“Is” is singular, while the subject is plural.",
+  "englishReasonPluralAm": "“Am” goes with “I”, not this plural subject.",
+  "englishReasonModalCans": "Modal “can” does not take an -s ending with “he”.",
+  "englishReasonModalTo": "After “can”, use the base verb directly without “to”.",
+  "englishReasonContinuousEats": "“Eats” is simple present and also does not agree with “we”; “now” calls for the continuous here.",
+  "englishReasonContinuousIs": "“Is” does not agree with “we”; use “are” with the -ing form.",
+  "englishReasonComparativeHeavy": "“Than” compares two things, so use a comparative form rather than “heavy”.",
+  "englishReasonComparativeHeaviest": "“Heaviest” is superlative; “than” compares two things using a comparative.",
+  "englishReasonSoon": "“Soon” means in a short time, not the opposite of early.",
+  "englishReasonQuick": "“Quick” describes speed rather than the opposite of early.",
+  "englishReasonPupil": "A pupil learns from a teacher; the question asks for the person who teaches.",
+  "englishReasonDriver": "A driver operates a vehicle; the question asks for the person who teaches.",
+  "englishReasonBakery": "A bakery sells baked goods, not loans of books.",
+  "englishReasonStation": "A station is a transport location, not a place that lends books.",
+  "englishReasonOpen": "“Open” describes access, not the opposite of empty.",
+  "englishReasonSmall": "“Small” describes size, not the opposite of empty.",
+  "englishReasonDinner": "“Dinner” generally names a later main meal rather than the morning meal.",
+  "englishReasonSupper": "“Supper” generally names an evening meal rather than the morning meal.",
+  "englishReasonLoud": "“Loud” is close in meaning to “noisy”, not its opposite.",
+  "englishReasonBusy": "“Busy” describes activity rather than the opposite of noisy.",
+  "englishReasonKitten": "A kitten is a young cat, not a young dog.",
+  "englishReasonCalf": "A calf is a young cow or other large mammal, not a young dog.",
+  "lessonTryAgain": "Try again",
+  "englishWrongAnswer": "You chose “{selected}”. {reason} Choose “{answer}” instead.",
+  "@englishWrongAnswer": {
+    "placeholders": {
+      "selected": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "labSentenceMisplaced": "“{actual}” is in position {index}. {reason} Put “{expected}” there, then arrange the remaining chunks.",
+  "@labSentenceMisplaced": {
+    "placeholders": {
+      "actual": {
+        "type": "String"
+      },
+      "index": {
+        "type": "int"
+      },
+      "reason": {
+        "type": "String"
+      },
+      "expected": {
+        "type": "String"
+      }
+    }
+  },
+  "labSentenceSubjectReason": "The subject tells us who does the action. Put it before the verb.",
+  "labSentenceVerbReason": "The verb follows the subject and describes its action.",
+  "labSentenceObjectReason": "The phrase after the verb completes the action in this sentence.",
+  "labSentenceTimeReason": "The time phrase can go at the beginning or the end. Keep the verb and its object together.",
+  "labSentenceTryAgain": "Look at chunk {index}, “{chunk}”. Check its place relative to the subject and the verb.",
+  "@labSentenceTryAgain": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "chunk": {
+        "type": "String"
+      }
+    }
+  },
+  "labSequenceVerified": "Correct. Add {step} each time: {last} + {step} = {answer}.",
+  "@labSequenceVerified": {
+    "placeholders": {
+      "last": {
+        "type": "int"
+      },
+      "step": {
+        "type": "int"
+      },
+      "answer": {
+        "type": "int"
+      }
+    }
+  },
+  "labSequenceTryAgain": "You chose {choice}. Compare {first} and {second} to find the step, then use it on the last number.",
+  "@labSequenceTryAgain": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      },
+      "first": {
+        "type": "int"
+      },
+      "second": {
+        "type": "int"
+      }
+    }
+  },
+  "damasAfterMove": "After {last}, consider {next}. {detail}",
+  "@damasAfterMove": {
+    "placeholders": {
+      "last": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mathMarkerMoved": "Moved the marker to {position}.",
+  "@mathMarkerMoved": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "mathMarkerPosition": "You are at {position}. Compare it with your starting point, {start}.",
+  "@mathMarkerPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "start": {
+        "type": "int"
+      }
+    }
+  },
+  "tutorChessTactics": "Look for a check or capture. Then ask what your opponent could play in reply.",
+  "tutorChessOpening": "Pick a move that develops a piece or contests the centre in this position.",
+  "tutorDamasCapture": "A capture is mandatory here. Find a complete legal capture path.",
+  "tutorDamasOpening": "Look at the pieces you can move. Pick a square that keeps your pieces working together.",
+  "mathMarkerLeft": "left",
+  "mathMarkerRight": "right",
+  "mathMarkerGoal": "You reached {position} after {steps} steps. That landing point is your answer.",
+  "@mathMarkerGoal": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "mathMarkerRemaining": "You are at {position}. Move {steps} more steps to the {direction}.",
+  "@mathMarkerRemaining": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      },
+      "direction": {
+        "type": "String"
+      }
+    }
+  },
+  "mathMarkerOvershot": "You went past the target at {position}. Move {steps} steps back to the {direction}.",
+  "@mathMarkerOvershot": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      },
+      "direction": {
+        "type": "String"
+      }
+    }
+  },
+  "labForcesBalancedNext": "Try increasing one force by 1 N. Predict the direction before you move the slider.",
+  "labHeatBalancedNext": "The blocks are at the same temperature. Warm one block to restart the transfer.",
+  "labEquatorNext": "Move the marker to either side of the equator and compare the latitude labels.",
+  "labForcesNext": "Increase the weaker force by {gap} N to see whether the arrows balance.",
+  "@labForcesNext": {
+    "placeholders": {
+      "gap": {
+        "type": "int"
+      }
+    }
+  },
+  "labHeatNext": "The blocks differ by {gap} °C. Transfer one step and check whether that gap shrinks.",
+  "@labHeatNext": {
+    "placeholders": {
+      "gap": {
+        "type": "int"
+      }
+    }
+  },
+  "labMapNext": "Each centimetre currently represents {scale} km. Increase the scale and predict what happens to the same route.",
+  "@labMapNext": {
+    "placeholders": {
+      "scale": {
+        "type": "String"
+      }
+    }
+  },
+  "labLatitudeNext": "The marker is {degrees}° from the equator. Move it toward 0° and watch the hemisphere label.",
+  "@labLatitudeNext": {
+    "placeholders": {
+      "degrees": {
+        "type": "int"
+      }
+    }
+  },
+  "labMotionNext": "At {speed} m/s, predict how much farther the cart will travel in one more second.",
+  "@labMotionNext": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "mathRetryHigher": "{answer} is too low. Try {expression} again with a larger result.",
+  "@mathRetryHigher": {
+    "placeholders": {
+      "answer": {
+        "type": "int"
+      },
+      "expression": {
+        "type": "String"
+      }
+    }
+  },
+  "mathRetryLower": "{answer} is too high. Try {expression} again with a smaller result.",
+  "@mathRetryLower": {
+    "placeholders": {
+      "answer": {
+        "type": "int"
+      },
+      "expression": {
+        "type": "String"
+      }
+    }
+  },
+  "exerciseModelNeeded": "A new exercise needs the on-device tutor. Check the model status, then select New exercise again.",
+  "exerciseGenerationFailed": "The tutor couldn’t create a fresh, usable exercise. Select New exercise to try again, or ask for a specific topic in chat.",
+  "exerciseTimedOut": "The local tutor ran out of time. Your exercise is saved on screen. Select New exercise to try again.",
+  "exerciseGenerating": "Creating your exercise…",
+  "boardPracticeCapture": "Capture an opposing piece.",
+  "boardPracticeCheck": "Give check to the opposing king.",
+  "boardPracticeDevelopment": "Develop a knight or bishop from its starting rank.",
+  "boardPracticeEvasion": "Get your king out of check.",
+  "boardPracticeQuiet": "Play a move without capturing.",
+  "boardPracticeCentral": "Play a non-capturing move to the central area (files c–f, ranks 3–6).",
+  "boardPracticePromotion": "Promote a piece.",
+  "boardPracticeMet": "{move} meets the goal.",
+  "@boardPracticeMet": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "boardPracticeMissed": "{move} is legal, but does not meet the goal. For example, {target} does.",
+  "@boardPracticeMissed": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exerciseBoardGoal": "For this exercise, play {target}.",
+  "@exerciseBoardGoal": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "exerciseTargetMatched": "You played {move} and met the exercise goal.",
+  "@exerciseTargetMatched": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "exerciseTargetMissed": "You played {move}. The exercise asked for {target}.",
+  "@exerciseTargetMissed": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "labSentenceMissingArticle": "Add the missing article: {phrase}.",
+  "@labSentenceMissingArticle": {
+    "description": "Feedback when a learner omits an article from a sentence tile.",
+    "placeholders": {
+      "phrase": {
+        "type": "String"
+      }
+    }
+  },
+  "labSentenceQuestionHint": "Place the auxiliary before the subject and verb. The time phrase can go first or last.",
+  "labSentenceQuestionAuxiliaryHint": "Place the auxiliary before the subject. A time phrase may come first.",
+  "labSentenceQuestionSubjectHint": "Put the subject after the auxiliary verb.",
+  "labSentenceQuestionVerbObjectHint": "Put the verb and its object after the subject.",
+  "labSentenceQuestionTimeHint": "Place the time phrase at the beginning or end of the question.",
+  "labSequenceGenericCorrect": "Correct: the next number is {answer}.",
+  "@labSequenceGenericCorrect": {
+    "placeholders": {
+      "answer": {
+        "type": "int"
+      }
+    }
+  },
+  "labSequenceGenericRetry": "{choice} does not follow the pattern. Try again.",
+  "@labSequenceGenericRetry": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      }
+    }
+  },
+  "grammarQuizStructurePrompt": "Which sentence uses the correct verb phrase?",
+  "grammarTargetPast": "affirmative simple past",
+  "grammarTargetPresent": "affirmative simple present",
+  "grammarTimeYesterday": "The day before today",
+  "grammarTimeLastWeek": "The previous week",
+  "grammarTimeToday": "On this day",
+  "grammarTimeNow": "At this moment",
+  "grammarTimeEveryDay": "Each day",
+  "grammarTimeEveryMorning": "Each morning",
+  "grammarTimeTomorrow": "The day after today",
+  "grammarTimeNextWeek": "The following week",
+  "grammarQuizMeaningPrompt": "Read the sentence. When does it describe the action? {sentence}",
+  "@grammarQuizMeaningPrompt": {"placeholders": {"sentence": {"type": "String"}}},
+  "grammarQuizMeaningCorrect": "Correct. The time phrase means {meaning}.",
+  "@grammarQuizMeaningCorrect": {"placeholders": {"meaning": {"type": "String"}}},
+  "grammarQuizMeaningWrong": "That means {choice}. Here the time phrase means {meaning}.",
+  "@grammarQuizMeaningWrong": {"placeholders": {"choice": {"type": "String"}, "meaning": {"type": "String"}}},
+  "grammarAskHint": "Give me a hint",
+  "grammarQuizMeaningHint": "Look at the time phrase: {time}.",
+  "@grammarQuizMeaningHint": {"placeholders": {"time": {"type": "String"}}},
+  "grammarQuizGapHint": "Check the subject “{subject}” and the requested form.",
+  "@grammarQuizGapHint": {"placeholders": {"subject": {"type": "String"}}},
+  "grammarQuizTransformHint": "Keep the action and subject; change the verb to the requested form.",
+  "grammarTargetPastNegative": "past negative",
+  "grammarTargetPresentNegative": "present negative",
+  "grammarTargetPastProgressive": "past progressive",
+  "grammarTargetPresentProgressive": "present progressive",
+  "grammarTargetModal": "a sentence with can",
+  "grammarTargetFuture": "future with will",
+  "grammarQuizGapPrompt": "Complete the sentence using {target}: {sentence}",
+  "@grammarQuizGapPrompt": {"placeholders": {"target": {"type": "String"}, "sentence": {"type": "String"}}},
+  "grammarQuizTransformPrompt": "Rewrite “{sentence}” using {target} and the time phrase “{time}”.",
+  "@grammarQuizTransformPrompt": {"placeholders": {"sentence": {"type": "String"}, "target": {"type": "String"}, "time": {"type": "String"}}},
+  "grammarQuizChoiceCorrect": "Correct: use “{verb}” for the requested form.",
+  "@grammarQuizChoiceCorrect": {"placeholders": {"verb": {"type": "String"}}},
+  "grammarQuizChoiceWrong": "“{choice}” does not use the requested form. Use “{verb}”.",
+  "@grammarQuizChoiceWrong": {"placeholders": {"choice": {"type": "String"}, "verb": {"type": "String"}}},
+  "grammarQuizStructureCorrect": "The correct verb phrase is “{verb}”.",
+  "@grammarQuizStructureCorrect": {
+    "description": "Explains the correct verb phrase in a grammar quiz.",
+    "placeholders": {
+      "verb": {
+        "type": "String"
+      }
+    }
+  },
+  "grammarQuizPrompt": "Which sentence uses the correct present-tense verb for its subject?",
+  "grammarQuizPastPrompt": "Which sentence uses the correct past-tense verb for its subject?",
+  "grammarQuizTimePrompt": "Which sentence is grammatical and places the time phrase correctly?",
+  "grammarQuizCorrect": "The verb agrees with the subject.",
+  "grammarQuizWrong": "Use “{verb}” with “{subject}” for this sentence.",
+  "@grammarQuizWrong": {
+    "placeholders": {
+      "verb": {
+        "type": "String"
+      },
+      "subject": {
+        "type": "String"
+      }
+    }
+  },
+  "grammarQuizMissingVerb": "This sentence needs a finite verb.",
+  "grammarQuizTimeCorrect": "This position for the time phrase is correct.",
+  "articleQuizIndefinitePrompt": "Choose the indefinite article to complete the sentence. {sentence}",
+  "@articleQuizIndefinitePrompt": {
+    "placeholders": {
+      "sentence": {
+        "type": "String"
+      }
+    }
+  },
+  "articleQuizDefinitePrompt": "Complete the second sentence about the same item. {sentence}",
+  "@articleQuizDefinitePrompt": {
+    "placeholders": {
+      "sentence": {
+        "type": "String"
+      }
+    }
+  },
+  "articleQuizZeroPrompt": "Complete the general statement. {sentence}",
+  "@articleQuizZeroPrompt": {
+    "placeholders": {
+      "sentence": {
+        "type": "String"
+      }
+    }
+  },
+  "articleVowelReason": "Use “an” before the vowel sound in “{noun}”.",
+  "@articleVowelReason": {
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      }
+    }
+  },
+  "articleConsonantReason": "Use “a” before the consonant sound in “{noun}”.",
+  "@articleConsonantReason": {
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      }
+    }
+  },
+  "articleDefiniteReason": "Use “the” because “{noun}” refers to the same one mentioned earlier.",
+  "@articleDefiniteReason": {
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      }
+    }
+  },
+  "articleZeroReason": "Use no article when “{noun}” refers to the substance in general.",
+  "@articleZeroReason": {
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      }
+    }
+  },
+  "articleNoArticle": "No article",
+  "subjectQuizNumericFeedback": "You chose {choice}. The correct answer is {answer}: {reason}",
+  "@subjectQuizNumericFeedback": {
+    "placeholders": {
+      "choice": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectQuizSpeedReason": "average speed is distance divided by time ({distance} ÷ {b} = {answer}).",
+  "subjectQuizDistanceReason": "distance is speed multiplied by time ({a} × {b} = {answer}).",
+  "subjectQuizForceReason": "opposite forces subtract ({sum} − {b} = {answer}).",
+  "subjectQuizScaleReason": "1 cm represents {b} km at this scale, so {a} cm represents {answer} km.",
+  "subjectQuizPatternReason": "add {b} to {third}, giving {answer}.",
+  "@subjectQuizSpeedReason": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizDistanceReason": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizForceReason": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizScaleReason": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizPatternReason": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectQuiz_physics_speed0": "A cyclist covers @distance@ km in @b@ hours. What is the average speed?",
+  "subjectQuiz_physics_speed1": "A train travels @distance@ km in @b@ hours. Find its average speed.",
+  "subjectQuiz_physics_speed2": "A boat covers @distance@ km over @b@ hours. How many kilometres per hour on average?",
+  "subjectQuiz_physics_distance0": "A runner maintains @a@ m/s for @b@ s. How far do they travel?",
+  "subjectQuiz_physics_distance1": "A cart moves at @a@ m/s for @b@ s. Find the distance travelled.",
+  "subjectQuiz_physics_distance2": "A swimmer moves at @a@ m/s for @b@ s. What distance is covered?",
+  "subjectQuiz_physics_force0": "A cart is pushed right with @sum@ N and left with @b@ N. What is the net force to the right?",
+  "subjectQuiz_physics_force1": "A box experiences @sum@ N east and @b@ N west. What is the net force east?",
+  "subjectQuiz_physics_force2": "Two horizontal forces push a sled right: @sum@ N and @b@ N. What is their combined force right?",
+  "subjectQuiz_geography_scale0": "A map scale is 1:@scale@. Two villages are @a@ cm apart on the map. What is the real distance in km?",
+  "subjectQuiz_geography_scale1": "On a 1:@scale@ map, a trail measures @a@ cm. What distance does it represent in km?",
+  "subjectQuiz_geography_scale2": "A map at 1:@scale@ shows two landmarks @a@ cm apart. Find their real distance in km.",
+  "subjectQuiz_logic_pattern0": "Each term increases by @b@. What follows @a@, @sum@, @third@?",
+  "subjectQuiz_logic_pattern1": "Continue this pattern, adding @b@ each time: @a@, @sum@, @third@, …",
+  "subjectQuiz_logic_pattern2": "A sequence starts @a@, @sum@, @third@. If the same increase continues, what comes next?",
+  "subjectQuiz_geography_direction0": "A town is east of the lake. Where is the lake relative to the town? | West | East | North | The reverse of east is west. | East describes the town from the lake; reverse it to west. | North is perpendicular to east, not its reverse.",
+  "subjectQuiz_geography_direction1": "A station is north of the park. Where is the park relative to the station? | South | North | East | The reverse of north is south. | North describes the station from the park; reverse it to south. | East is perpendicular to north, not its reverse.",
+  "subjectQuiz_geography_direction2": "A beach is west of the hotel. Where is the hotel relative to the beach? | East | West | South | The reverse of west is east. | West describes the beach from the hotel; reverse it to east. | South is perpendicular to west, not its reverse.",
+  "subjectQuiz_geography_hemisphere0": "A location is at @a@° S latitude. Which hemisphere contains it? | Southern | Northern | On the equator | S means south of the equator. | S means south, not north. | The equator is 0° latitude, not @a@° S.",
+  "subjectQuiz_geography_hemisphere1": "A location is at @b@° N latitude. Which hemisphere contains it? | Northern | Southern | On the equator | N means north of the equator. | N means north, not south. | The equator is 0° latitude, not @b@° N.",
+  "subjectQuiz_geography_hemisphere2": "A place lies at @sum@° S latitude. Where is it? | South of the equator | North of the equator | On the equator | S means south of the equator. | S denotes south, not north. | The equator is 0° latitude, not @sum@° S.",
+  "subjectQuiz_logic_conditional0": "If the score is at least @a@, a student passes. A student scores @sum@. What must follow? | The student passes. | The student fails. | The score is below @a@. | @sum@ is at least @a@, so the stated condition guarantees a pass. | A score of @sum@ meets the stated pass condition. | @sum@ is greater than @a@.",
+  "subjectQuiz_logic_conditional1": "If a tank has at least @a@ litres, a light turns on. It contains @sum@ litres. What must follow? | The light is on. | The light is off. | The tank has less than @a@ litres. | @sum@ litres meets the stated condition, so the light is on. | @sum@ litres meets the condition for the light to turn on. | @sum@ is greater than @a@.",
+  "subjectQuiz_logic_conditional2": "If at least @a@ tickets sell, the show runs. The organisers sell @sum@ tickets. What must follow? | The show runs. | The show is cancelled. | Fewer than @a@ tickets sell. | @sum@ is at least @a@, so the stated rule guarantees the show runs. | The stated threshold is met. | @sum@ is greater than @a@.",
+  "subjectQuiz_logic_converse0": "If a score is at least @a@, a student passes. A student passes. Must the score be at least @a@? | Not necessarily | Yes, always | The score must be below @a@ | The stated rule does not rule out a pass with a lower score. | The rule does not say a lower score cannot pass. | A score of @sum@ meets the rule and could pass.",
+  "subjectQuiz_logic_converse1": "If a tank has at least @a@ litres, its light is on. The light is on. Must it contain at least @a@ litres? | Not necessarily | Yes, always | It must contain less than @a@ litres | The light could be on for another reason at a lower level. | The rule does not exclude other reasons for the light. | A level of @sum@ litres also satisfies the stated rule.",
+  "subjectQuiz_logic_converse2": "If at least @a@ tickets sell, a show runs. The show runs. Must at least @a@ tickets have sold? | Not necessarily | Yes, always | Fewer than @a@ must have sold | The show might run even if fewer tickets sold. | The rule does not exclude running with fewer tickets. | The show can also run after @sum@ tickets sell.",
+  "subjectQuizDirection0": "A walker faces {direction} and turns {degrees}° clockwise. Which direction are they facing?",
+  "subjectQuizDirection1": "A boat initially heads {direction}. After a {degrees}° clockwise turn, which direction does it head?",
+  "subjectQuizDirection2": "A compass arrow points {direction}. Rotate it {degrees}° clockwise. Where does it point?",
+  "subjectQuizDirectionFeedback": "A {degrees}° clockwise turn from {start} ends at {answer}. {choice} is {verdict}.",
+  "subjectQuizDirectionCorrect": "correct",
+  "subjectQuizDirectionWrong": "not the resulting direction",
+  "subjectQuizNorth": "north",
+  "subjectQuizEast": "east",
+  "subjectQuizSouth": "south",
+  "subjectQuizWest": "west",
+  "@subjectQuizDirection0": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      },
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizDirection1": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      },
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizDirection2": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      },
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "@subjectQuizDirectionFeedback": {
+    "placeholders": {
+      "degrees": {
+        "type": "String"
+      },
+      "start": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      },
+      "choice": {
+        "type": "String"
+      },
+      "verdict": {
+        "type": "String"
+      }
+    }
+  },
+  "subjectQuizForceSameReason": "forces in the same direction add ({sum} + {b} = {answer}).",
+  "@subjectQuizForceSameReason": {
+    "placeholders": {
+      "sum": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "patternDescCorrect": "Correct. Subtract {step} each time: {last} − {step} = {answer}.",
+  "@patternDescCorrect": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "answer": {
+        "type": "int"
+      }
+    }
+  },
+  "patternDescRetry": "You chose {choice}. Subtract {step} each time; apply that to {last} and try again.",
+  "@patternDescRetry": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      },
+      "step": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "patternGeoCorrect": "Correct. Multiply by {ratio} each time: {last} × {ratio} = {answer}.",
+  "@patternGeoCorrect": {
+    "placeholders": {
+      "ratio": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "answer": {
+        "type": "int"
+      }
+    }
+  },
+  "patternGeoRetry": "You chose {choice}. Multiply by {ratio} each time; apply that to {last} and try again.",
+  "@patternGeoRetry": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      },
+      "ratio": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "patternAltCorrect": "Correct. The changes alternate between {first} and {second}; apply {second} to {last} to get {answer}.",
+  "@patternAltCorrect": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "last": {
+        "type": "int"
+      },
+      "answer": {
+        "type": "int"
+      }
+    }
+  },
+  "patternAltRetry": "You chose {choice}. The changes alternate between {first} and {second}; apply {second} to {last} and try again.",
+  "@patternAltRetry": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      },
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "mathRetryInverse": "You chose {choice}. Check: {check} should equal {expected}. Try again.",
+  "@mathRetryInverse": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      },
+      "check": {
+        "type": "String"
+      },
+      "expected": {
+        "type": "int"
+      }
+    }
+  },
+  "mathRetryZeroProduct": "You chose {choice}. Check what happens when you multiply by zero, then try again.",
+  "@mathRetryZeroProduct": {
+    "placeholders": {
+      "choice": {
+        "type": "int"
+      }
+    }
+  },
+  "englishPastQuestionInstruction": "Ask what someone did yesterday.",
+  "englishPoliteRequestInstruction": "Make a polite request.",
+  "labPredictMap": "Predict: after changing the scale, will the real distance increase, decrease or stay the same?",
+  "labPredictForce": "Predict: after changing the forces, which way will the net force point?",
+  "labIncrease": "Increase",
+  "labDecrease": "Decrease",
+  "labSame": "Stay the same",
+  "labLeft": "Left",
+  "labRight": "Right",
+  "labBalanced": "Balanced",
+  "labPredictionCorrect": "Your prediction matched the result.",
+  "labPredictionIncorrect": "Your prediction did not match the result.",
+  "labPredictionPending": "Now change a control to test your prediction.",
+  "labWrongTransition": "The last transition is {actual}; the rule requires {expected}.",
+  "@labWrongTransition": {
+    "placeholders": {
+      "actual": {
+        "type": "String"
+      },
+      "expected": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChangeEmpty": "Play a move first, then I can explain what changed.",
+  "moveChangeMoved": "Your move went from {fromSquare} to {toSquare}.",
+  "@moveChangeMoved": {
+    "placeholders": {
+      "fromSquare": {
+        "type": "String"
+      },
+      "toSquare": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChangeCapture": "It captured a piece on {square}.",
+  "@moveChangeCapture": {
+    "placeholders": {
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChangePromotion": "It promoted on {square}.",
+  "@moveChangePromotion": {
+    "placeholders": {
+      "square": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChangeCastle": "The rook also moved from {fromSquare} to {toSquare}.",
+  "@moveChangeCastle": {
+    "placeholders": {
+      "fromSquare": {
+        "type": "String"
+      },
+      "toSquare": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChangeCheck": "That move gave check.",
+  "moveChangeReply": "The opponent then played {move}.",
+  "@moveChangeReply": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceSolvedWithHelp": "You solved this one with help. Try a fresh example of the same skill.",
+  "practiceIndependentReview": "You solved a fresh example independently.",
+  "practiceRevisitOpening": "Let’s revisit an earlier example of this skill.",
+  "practiceReviewMistake": "Practise this mistake",
+  "englishCorrectionDidBaseReason": "After did, use the base form of the verb. For example, ask “Did she go?”",
+  "englishCorrectionPastReason": "Use the past form for an action completed yesterday or last week.",
+  "practiceCurrentQuestion": "Here’s your current question. {prompt}",
+  "@practiceCurrentQuestion": {
+    "placeholders": {
+      "prompt": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceReviewOpening": "Try this one on your own. It uses the skill you just practised.",
+  "topicQuizTitle": "{topic} · {count, plural, one {1 question} other {{count} questions}}",
+  "@topicQuizTitle": {"placeholders":{"topic":{"type":"String"},"count":{"type":"int"}}},
+  "topicQuizNeedsModel": "Enable on-device AI to create a quiz about {topic}, then repeat your request.",
+  "@topicQuizNeedsModel": {"placeholders":{"topic":{"type":"String"}}},
+  "topicQuizFailed": "I couldn’t put together a new quiz about {topic} from this response. Try a narrower topic.",
+  "@topicQuizFailed": {"placeholders":{"topic":{"type":"String"}}},
+  "practiceUnsupported": "I can discuss that topic in chat. Choose a supported practice skill for an exercise I can check.",
+  "practiceHintAdd": "Start at {left} and count forward {right}. What number do you reach?",
+  "@practiceHintAdd": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "right": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceHintSubtract": "Start at {left} and count back {right}.",
+  "@practiceHintSubtract": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "right": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceHintMultiply": "Think of {left} groups of {right}. Add the groups together.",
+  "@practiceHintMultiply": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "right": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceHintDivide": "How many groups of {right} fit into {left}?",
+  "@practiceHintDivide": {
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "patternRuleSubtract": "Subtract {amount} each time.",
+  "@patternRuleSubtract": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "patternRuleUnverified": "I can’t verify a constant step, whole-number multiplier, or repeating pair of steps across those terms. What rule is the exercise asking you to use?",
+  "logicLetterPatternHint": "Count how many alphabet positions separate each pair of letters. Apply that jump to the final letter.",
+  "practiceHintPattern": "Compare {first} with {second} and look at the next jump. Does the same operation repeat or alternate?",
+  "@practiceHintPattern": {
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "second": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceHintCombinedForces": "Check the direction of each push. Forces in the same direction add. Opposing forces subtract.",
+  "practiceHintForce": "Compare the two force arrows. Which is longer, or are they equal?",
+  "practiceHintScale": "Read how many kilometres one centimetre represents. Multiply that by the route length on the map.",
+  "practiceHintSpeed": "Speed is distance divided by elapsed time. Keep the distance and time units consistent.",
+  "practiceHintDistance": "Distance is speed multiplied by elapsed time. Match the units before multiplying.",
+  "practiceHintDirection": "Trace the turn one quarter-turn at a time on a compass.",
+  "practiceHintHemisphere": "Check which side of zero the coordinate falls on and which axis it measures.",
+  "practiceHintConditional": "Identify the condition first. Which conclusion does the rule guarantee when that condition holds?",
+  "practiceHintConverse": "Consider whether a different condition could also produce the same result.",
+  "practiceHintBoard": "Look for a legal move that meets this goal: {goal}",
+  "@practiceHintBoard": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "netForcePrompt": "Opposing forces act on an object: ← {left} N | {right} N →. What is the net force?",
+  "@netForcePrompt": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "right": {
+        "type": "int"
+      }
+    }
+  },
+  "netForceLeft": "{value} N left",
+  "@netForceLeft": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "netForceRight": "{value} N right",
+  "@netForceRight": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "netForceZero": "0 N (balanced)",
+  "netForceFeedback": "You chose {chosen}. Opposing forces subtract: {left} N left and {right} N right give {actual}.",
+  "@netForceFeedback": {
+    "placeholders": {
+      "chosen": {
+        "type": "String"
+      },
+      "left": {
+        "type": "int"
+      },
+      "right": {
+        "type": "int"
+      },
+      "actual": {
+        "type": "String"
+      }
+    }
+  },
+  "patternRuleAlternating": "Rule: alternate {first}, then {second}.",
+  "@patternRuleAlternating": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "patternRuleArithmetic": "Rule: change by {step} each time.",
+  "@patternRuleArithmetic": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "patternRuleGeometric": "Rule: multiply by {ratio} each time.",
+  "@patternRuleGeometric": {
+    "placeholders": {
+      "ratio": {
+        "type": "int"
+      }
+    }
+  },
+  "stockReview_logic_disjunction": "A card is red or blue. It is not blue. What follows? | It is red | It is green | Its color is unknown | Only red and blue are possible, so excluding blue leaves red. | The switch is either on or off. It is not on. What follows? | It is off | It is broken | It must be on | The stated alternatives are on and off; excluding on leaves off.",
+  "stockReview_logic_letters": "Continue the alphabet pattern: B, D, F, H, … | J | I | K | Skip one letter each time. | Continue the alphabet pattern: C, E, G, I, … | K | J | L | Each term is two alphabet positions after the previous one.",
+  "stockReview_logic_doubling": "Continue the same rule: 5, 10, 20, 40, … | 80 | 60 | 50 | Each term is twice the previous term. | Continue the same rule: 4, 8, 16, 32, … | 64 | 48 | 40 | Each term is multiplied by two.",
+  "stockReview_logic_shape": "How many sides does a quadrilateral have? | Four | Three | Five | A quadrilateral is defined as a four-sided polygon. | How many sides does a pentagon have? | Five | Four | Six | A pentagon is defined as a five-sided polygon.",
+  "stockReview_logic_order": "Mia arrived before Leo, and Leo before Ava. Who arrived last? | Ava | Mia | Leo | The stated order is Mia, Leo, Ava. | A is taller than B, and B is taller than C. Who is shortest? | C | A | B | The order from tallest to shortest is A, B, C.",
+  "stockReview_geography_ocean": "Which ocean lies between Asia and the Americas? | Pacific Ocean | Indian Ocean | Arctic Ocean | The Pacific Ocean lies between Asia and the Americas. | Which ocean borders the eastern coast of Africa? | Indian Ocean | Arctic Ocean | Southern Ocean | The Indian Ocean borders eastern Africa.",
+  "stockReview_geography_capital": "Which city is the capital of France? | Paris | Lyon | Marseille | Paris is the capital of France. | Which city is the capital of Italy? | Rome | Milan | Naples | Rome is the capital of Italy.",
+  "stockReview_geography_continent": "On which continent is the Gobi Desert? | Asia | Africa | Europe | The Gobi Desert is in Asia. | On which continent is the Atacama Desert? | South America | Africa | Europe | The Atacama Desert is in South America.",
+  "stockReview_geography_contours": "On a contour map, widely spaced contour lines generally indicate what? | A gentle slope | A steep slope | A river boundary | A small elevation change over a long horizontal distance indicates a gentle slope. | On a contour map, a steep slope usually has what? | Closely spaced contour lines | Widely spaced contour lines | No contour lines | Close contours show elevation changing quickly over horizontal distance.",
+  "stockReview_geography_climate": "Which describes climate? | The region usually has cold winters | Snow is falling right now | It rained yesterday | Climate describes typical conditions over a long period. | Which is a weather observation? | It is windy this afternoon | The region has dry summers on average | Winters are typically mild | Weather describes conditions at a particular time.",
+  "stockReview_physics_gravity": "What causes an unsupported apple to fall toward Earth? | Gravity | Magnetism | Sound | Earth’s gravitational attraction pulls the apple toward Earth. | What holds the Moon in orbit around Earth? | Gravity | Friction | Sound | Earth’s gravity provides the attraction needed for the Moon’s orbit.",
+  "stockReview_physics_force_unit": "Which quantity is measured in newtons? | Force | Time | Temperature | The newton is the SI unit of force. | A push is measured as 3 N. What does N measure? | Force | Power | Distance | N stands for newtons, the SI unit of force.",
+  "stockReview_physics_elastic": "What energy is stored in a compressed spring? | Elastic potential energy | Sound energy | Nuclear energy | A compressed spring stores elastic potential energy. | What energy does a stretched elastic band store? | Elastic potential energy | Nuclear energy | Sound energy | Stretching an elastic band stores elastic potential energy.",
+  "stockReview_physics_velocity": "A car turns while its speed stays constant. What changes? | Its velocity direction | Its mass | Its speed | Velocity includes direction; turning changes it even when speed stays constant. | A runner moves at the same speed around a bend. What changes? | Direction of velocity | Mass | Speed | Velocity changes when direction changes, even at constant speed.",
+  "stockReview_physics_conduction": "A metal pan handle and a wooden handle are equally hot. Which normally transfers heat to your hand faster? | The metal handle | The wooden handle | Both necessarily transfer heat equally fast | Metal generally conducts heat faster than wood. | Why does a metal surface feel colder than a wooden surface at the same temperature below skin temperature? | Metal draws heat from your hand faster | Metal must be at a lower temperature | Wood generates heat | Metal generally conducts heat away from skin faster.",
+  "stockReview_physics_inertia": "An object moves in a straight line at constant velocity. What is its net force? | Zero | A force in the direction of motion | A force opposite the motion | Constant velocity means zero acceleration, hence zero net force. | A puck slides with zero net force. How does its velocity change? | It stays constant | It must slow down | It must speed up | Zero net force means zero acceleration, so velocity remains constant.",
+  "stockReview_english_agreement": "Complete the habitual action: She ___ to work every day. | walks | walk | walking | Use walks with she when talking about a daily habit. | Complete the habitual action: He ___ breakfast at seven every morning. | eats | eat | eating | Use eats with he when talking about a daily habit.",
+  "stockReview_english_opposites": "Which word is the opposite of “large”? | Small | Huge | Wide | Small is the opposite of large. | Which word is the opposite of “early”? | Late | Soon | Quick | Late is the opposite of early.",
+  "stockReview_english_article": "Choose the indefinite article: “I saw ___ orange.” | an | a | the | Use an before the vowel sound in orange. | Choose the indefinite article: “She found ___ book.” | a | an | the | Use a before the consonant sound in book.",
+  "stockReview_english_past": "Complete the finished action: “Yesterday, we ___ football.” | played | play | will play | Played is the past form and yesterday marks a finished past time. | Complete the finished action: “Last week, she ___ her friend.” | visited | visits | will visit | Visited is the past form and last week marks a finished past time.",
+  "stockReview_english_polite": "Which is the most polite request for a pen? | Could I borrow a pen, please? | Give me a pen now. | Pen. Now. | Could I borrow …, please? is a polite request. | Which is the most polite request for help? | Could you help me, please? | Help me now. | You. Help. | Could you …, please? is a polite request.",
+  "stockReview_english_library": "Where can you usually borrow a book and return it later? | A library | A bookshop | A bakery | Libraries lend books; bookshops usually sell them. | Which place usually sells books rather than lending them? | A bookshop | A library | A swimming pool | Bookshops sell books; libraries lend them.",
+  "stockReview_english_price": "Which question asks the price of a ticket? | How much is the ticket? | How old is the ticket? | Where is the ticket? | How much asks for the price. | Which question asks the price of a bag? | How much does the bag cost? | How old is the bag? | Where is the bag? | How much does it cost asks for the price.",
+  "stockReview_english_age": "Complete: “She ___ ten years old.” | is | has | does | English uses the verb be to express age: she is ten. | Complete: “They ___ nine years old.” | are | have | do | English uses the verb be to express age: they are nine.",
+  "nounPluralPrompt": "What is the plural of “{noun}”?",
+  "@nounPluralPrompt": {
+    "description": "Ask for the plural form of an English noun",
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      }
+    }
+  },
+  "nounPluralFeedback": "The plural of “{noun}” is “{plural}”.",
+  "@nounPluralFeedback": {
+    "description": "Explain the correct plural of an English noun",
+    "placeholders": {
+      "noun": {
+        "type": "String"
+      },
+      "plural": {
+        "type": "String"
+      }
+    }
+  },
+  "starTrailTitle": "My star trail",
+  "starTrailCount": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@starTrailCount": {"description": "Number of stars earned in a subject", "placeholders": {"count": {"type": "int"}}},
+  "starTrailHomeAction": "Open my star trail",
+  "starTrailEarned": "Star earned!",
+  "starTrailBadgeEarned": "Badge earned!",
+  "starTrailChooseSubject": "Choose a subject",
+  "starTrailJourney": "Your journey",
+  "starTrailIntro": "Solve a new challenge to light a star. Hints are welcome!",
+  "starTrailNextBadge": "Next badge at {count} stars",
+  "@starTrailNextBadge": {"description": "Stars needed to reach the next badge", "placeholders": {"count": {"type": "int"}}},
+  "starTrailComplete": "Amazing! You reached every badge!",
+  "starTrailBadge": "Badge at {count} stars",
+  "@starTrailBadge": {"description": "A milestone badge on the star trail", "placeholders": {"count": {"type": "int"}}},
+  "starTrailBadgeUnlocked": "Earned",
+  "starTrailBadgeLocked": "Not yet earned",
+  "starTrailPlay": "Keep practicing",
+  "starTrailStargazer": "Stargazer",
+  "starTrailMoonWalker": "Moon Walker",
+  "starTrailStarCaptain": "Star Captain",
+  "starTrailStop": "Star {number}: {status}",
+  "@starTrailStop": {"description": "Accessible status of a star on the trail", "placeholders": {"number": {"type": "int"}, "status": {"type": "String"}}},
+  "trailSkill_development": "Move a knight or bishop",
+  "trailSkill_capture": "Capture a piece",
+  "trailSkill_check": "Put the king in check",
+  "trailSkill_evasion": "Escape check",
+  "trailSkill_quiet": "Make a move without capturing",
+  "trailSkill_central": "Move towards the center",
+  "trailSkill_promotion": "Promote a piece",
+  "trailSkill_addition": "Put two groups together",
+  "trailSkill_subtraction": "Take away",
+  "trailSkill_multiplication": "Multiply groups",
+  "trailSkill_division": "Divide into groups",
+  "trailSkill_addition_carry": "Add with carrying",
+  "trailSkill_subtraction_borrow": "Subtract with borrowing",
+  "trailSkill_english_opposites": "Spot opposite words",
+  "trailSkill_english_article": "Choose a or an",
+  "trailSkill_english_agreement": "Choose the right verb",
+  "trailSkill_english_past": "Talk about the past",
+  "trailSkill_english_polite": "Choose a polite request",
+  "trailSkill_english_price": "Ask about a price",
+  "trailSkill_logic_shape": "Count sides of shapes",
+  "trailSkill_logic_order": "Work out the order",
+  "trailSkill_logic_letters": "Continue a letter pattern",
+  "trailSkill_logic_doubling": "Double the number",
+  "trailSkill_logic_pattern": "Continue a number pattern",
+  "trailSkill_logic_conditional": "Follow an if-then rule",
+  "trailSkill_logic_converse": "Check what a rule proves",
+  "trailSkill_logic_disjunction": "Choose between two options",
+  "trailSkill_geography_continent": "Find a desert’s continent",
+  "trailSkill_geography_ocean": "Find the right ocean",
+  "trailSkill_geography_direction": "Find the opposite direction",
+  "trailSkill_geography_capital": "Find the capital city",
+  "trailSkill_geography_climate": "Tell climate from weather",
+  "trailSkill_geography_scale": "Work out distance on a map",
+  "trailSkill_geography_contours": "Read a contour map",
+  "trailSkill_geography_hemisphere": "Find the hemisphere",
+  "trailSkill_physics_gravity": "Explore gravity",
+  "trailSkill_physics_elastic": "Explore energy in springs",
+  "trailSkill_physics_force": "Work out combined forces",
+  "trailSkill_physics_force_unit": "Measure force in newtons",
+  "trailSkill_physics_speed": "Work out average speed",
+  "trailSkill_physics_inertia": "Explore motion and force",
+  "trailSkill_physics_net_force": "Work out net force",
+  "trailSkill_physics_velocity": "Explore speed and direction",
+  "trailSkill_physics_conduction": "Explore how heat travels",
+  "skillTrailTitle": "Your skill trail",
+  "skillTrailChooseAge": "Choose your age group",
+  "skillTrailAgeEarly": "Ages 4–6",
+  "skillTrailAgeMiddle": "Ages 7–9",
+  "skillTrailAgeOlder": "Ages 10–12",
+  "skillTrailChooseAgeHint": "Choose an age group to see your skills. You can change it anytime.",
+  "skillTrailAllSubjects": "Your subjects",
+  "skillTrailNoSkills": "Coming soon",
+  "skillTrailProgress": "{learned} of {total} learned",
+  "@skillTrailProgress": {"description": "Number of learned skills in a subject", "placeholders": {"learned": {"type": "int"}, "total": {"type": "int"}}},
+  "skillTrailEmptyBand": "Skills for this age group are coming soon.",
+  "skillTrailBandComplete": "You learned every skill on this path!",
+  "skillTrailLearningNow": "Learning now",
+  "skillTrailNext": "Next",
+  "skillTrailLearned": "Learned",
+  "skillTrailNoneLearned": "Your learned skills will appear here.",
+  "skillTrailExamples": "{count} of 2 examples solved",
+  "@skillTrailExamples": {"description": "Number of distinct examples checked toward learning a skill", "placeholders": {"count": {"type": "int"}}},
+  "trailGoalOpening": "Let’s {skill}.",
+  "@trailGoalOpening": {"description": "Professor introduces the current skill", "placeholders": {"skill": {"type": "String"}}},
+  "trailSkill_logic_simple_shapes": "Find simple shapes",
+  "stockReview_logic_simple_shapes": "Which shape is round? | Circle | Square | Triangle | A circle is round. | Which shape has three sides? | 🔺 Triangle | ⚪ Circle | 🟦 Square | A triangle has three sides. | Which shape has four equal sides? | Square | Circle | Triangle | A square has four equal sides.",
+  "trailSkill_logic_before_after": "Find what comes next",
+  "stockReview_logic_before_after": "What comes after 1? | 2 | 3 | 4 | Two comes after one. | What comes before 3? | 2 | 4 | 5 | Two comes before three. | What comes after A? | B | C | D | B comes after A.",
+  "trailSkill_logic_simple_patterns": "Continue a simple pattern",
+  "stockReview_logic_simple_patterns": "What comes next: 🔴 🔵 🔴 🔵 …? | 🔴 | 🔵 | 🟢 | Red and blue take turns. | What comes next: ⭐ 🌙 ⭐ 🌙 …? | ⭐ | 🌙 | ☀️ | Star and moon take turns. | What comes next: 🐱 🐶 🐱 🐶 …? | 🐱 | 🐶 | 🐰 | Cat and dog take turns.",
+  "trailSkill_geography_land_water": "Spot land and water",
+  "stockReview_geography_land_water": "Which is water? | Ocean | Mountain | Field | An ocean is a large body of water. | Which is land? | Mountain | Ocean | Lake | A mountain is on land. | Which place holds water? | Lake | Hill | Forest | A lake is water surrounded by land.",
+  "trailSkill_geography_map_pictures": "Read a picture map",
+  "stockReview_geography_map_pictures": "On a map, 🌳 means a tree. What does 🌳 show? | Tree | House | River | The map says 🌳 means a tree. | On a map, 🏠 means a house. What does 🏠 show? | House | Tree | Lake | The map says 🏠 means a house. | On a map, ⭐ means a playground. What does ⭐ show? | Playground | School | Shop | The map says ⭐ means a playground.",
+  "trailSkill_geography_near_far": "Compare near and far",
+  "stockReview_geography_near_far": "A tree is next to you. A hill is far away. What is nearer? | Tree | Hill | Both are equally near | The tree is next to you. | A shop is across the street. A lake is far away. What is farther? | Lake | Shop | Both are equally far | The lake is far away. | A ball is at your feet. A house is far away. What is nearer? | Ball | House | Both are equally near | The ball is at your feet.",
+  "trailSkill_physics_push_pull": "Spot pushes and pulls",
+  "stockReview_physics_push_pull": "You move a toy car away with your hand. Push or pull? | Push | Pull | Neither | You push the car away. | A wagon rolls toward you as you tug its rope. Push or pull? | Pull | Push | Neither | You pull the wagon towards you. | You press a door with your hands. It opens away from you. Push or pull? | Push | Pull | Neither | You push the door away.",
+  "trailSkill_physics_falling": "See what falls",
+  "stockReview_physics_falling": "You let go of a ball. Where does it go? | Down | Up | Sideways only | The ball falls towards the ground. | A leaf falls from a tree. Where does it go? | Down | Up | Into space | The leaf falls towards the ground. | A toy drops from a table. Where does it go? | Down | Up | Through the ceiling | The toy falls towards the ground.",
+  "trailSkill_physics_motion": "Explore bouncing and rolling",
+  "stockReview_physics_motion": "What can a round ball do on the floor? | Roll | Grow wings | Turn into a tree | A round ball can roll. | A bouncy ball hits the floor. What can it do? | Bounce up | Fly to the Moon | Turn into water | A bouncy ball can bounce back up. | What can a toy car with wheels do on the floor? | Roll | Grow leaves | Melt into juice | Its wheels can roll on the floor.",
+  "trailSkill_english_colors": "Name colors in English",
+  "stockReview_english_colors": "Which word names this color: 🔴? | Red | Blue | Green | Red is the English word for this color. | Which word names this color: 🔵? | Blue | Red | Green | Blue is the English word for this color. | Which word names this color: 🟢? | Green | Red | Blue | Green is the English word for this color.",
+  "trailSkill_english_animals": "Name animals in English",
+  "stockReview_english_animals": "Which word names this animal: 🐱? | Cat | Dog | Fish | Cat is the English word for this animal. | Which word names this animal: 🐶? | Dog | Cat | Fish | Dog is the English word for this animal. | Which word names this animal: 🐟? | Fish | Cat | Dog | Fish is the English word for this animal.",
+  "trailSkill_english_greetings": "Choose English greetings",
+  "stockReview_english_greetings": "What can you say to greet someone? | Hello | Goodbye | Night | Hello is a greeting. | What can you say when leaving? | Goodbye | Hello | Morning | Goodbye is a way to say you are leaving. | What can you say to greet someone in the morning? | Good morning | Good night | Goodbye | Good morning is a morning greeting.",
+  "trailMasteredNext": "You learned to {skill}! Next, let’s {next}.",
+  "trailMasteredComplete": "You learned to {skill}! You finished this path.",
+  "trailSkillClue": "Look closely at each choice.",
+  "trailHint_english_colors": "Think of the color named in each choice.",
+  "trailHint_english_animals": "Think about what kind of animal the question describes.",
+  "trailHint_english_greetings": "Think about what you say when you meet someone.",
+  "trailHint_english_article": "Listen to the first sound of the word after the gap.",
+  "trailHint_english_agreement": "Look at who does the action, then compare the verb endings.",
+  "trailHint_english_past": "Look for a word that tells you when the action happened.",
+  "trailHint_english_polite": "Look for a request that sounds kind and respectful.",
+  "trailHint_english_price": "Find the question that asks about money.",
+  "trailHint_logic_simple_shapes": "Look at the shape and count its sides or corners.",
+  "trailHint_logic_before_after": "Put the items in the order described, one at a time.",
+  "trailHint_logic_simple_patterns": "Look at what repeats, then continue the same order.",
+  "trailHint_logic_letters": "Look at how many alphabet positions separate the letters.",
+  "trailHint_logic_doubling": "Compare each number with the one before it.",
+  "trailHint_logic_pattern": "Compare neighboring terms to find a repeating rule.",
+  "trailHint_logic_conditional": "Find the condition and what follows from it.",
+  "trailHint_logic_converse": "Check which part is the condition and which part follows.",
+  "trailHint_logic_disjunction": "List the possible choices, then eliminate the one ruled out.",
+  "trailHint_geography_land_water": "Think about whether the place is dry land or covered by water.",
+  "trailHint_geography_map_pictures": "Look at the picture and consider what it represents on a map.",
+  "trailHint_geography_near_far": "Compare the distances from the starting place.",
+  "trailHint_geography_ocean": "Picture the places named on a world map.",
+  "trailHint_geography_capital": "Think about which city is the country’s seat of government.",
+  "trailHint_geography_climate": "Think about whether the question describes a long period or one day.",
+  "trailHint_geography_scale": "Use the map scale to connect map distance with real distance.",
+  "trailHint_geography_contours": "Compare how close together the contour lines are.",
+  "trailHint_geography_hemisphere": "Find the equator and consider which side the place is on.",
+  "trailHint_physics_push_pull": "Think about whether the force moves the object away or toward you.",
+  "trailHint_physics_falling": "Think about what happens when an object is not held up.",
+  "trailHint_physics_motion": "Look for a change in where the object is.",
+  "trailHint_physics_force_unit": "Look for the quantity being measured, not its number.",
+  "trailHint_physics_speed": "Compare the distance traveled with the time taken.",
+  "trailHint_physics_inertia": "Think about whether the motion changes when the net force is zero.",
+  "trailHint_physics_net_force": "Consider the direction and size of each force.",
+  "trailHint_physics_velocity": "Think about direction as well as speed.",
+  "trailHint_physics_conduction": "Compare how quickly heat travels through the materials.",
+  "@trailMasteredNext": {"description": "Professor feedback after demonstrating a skill", "placeholders": {"skill": {"type": "String"}, "next": {"type": "String"}}},
+  "@trailMasteredComplete": {"description": "Professor feedback after demonstrating a skill", "placeholders": {"skill": {"type": "String"}}},
+  "homeSyllabusTitle": "My syllabus",
+  "subjectSyllabusTitle": "{subject} syllabus",
+  "@subjectSyllabusTitle": {"description": "Syllabus for one school subject", "placeholders": {"subject": {"type": "String"}}},
+  "syllabusPreview": "Preview for ages 4–6. Choose your age group for your own path.",
+  "syllabusPreviewShort": "Preview for ages 4–6",
+  "syllabusViewSubject": "Choose a syllabus",
+  "syllabusStartPractice": "Practice this subject",
+  "syllabusComplete": "You learned every skill on this path!",
+  "syllabusCurrentSummary": "Now: {current}",
+  "@syllabusCurrentSummary": {"placeholders": {"current": {"type": "String"}}},
+  "syllabusCurrentNextSummary": "Now: {current} · Next: {next}",
+  "@syllabusCurrentNextSummary": {"placeholders": {"current": {"type": "String"}, "next": {"type": "String"}}},
+  "syllabusEarned": "You learned this!",
+  "syllabusCurrent": "Learning now",
+  "syllabusUpcoming": "Coming up",
+  "syllabusExercise": "Exercise",
+  "syllabusExerciseDone": "Exercise {number} done: {exercise}",
+  "@syllabusExerciseDone": {"placeholders": {"exercise": {"type": "String"}, "number": {"type": "int"}}},
+  "syllabusPracticeNext": "Exercise {number}: Practice next",
+  "@syllabusPracticeNext": {"placeholders": {"number": {"type": "int"}}},
+  "syllabusExerciseUpcoming": "Exercise {number}: Coming up",
+  "@syllabusExerciseUpcoming": {"placeholders": {"number": {"type": "int"}}},
+  "homeContinueTitle": "Your next lesson",
+  "homeSubjectsTitle": "Choose a subject",
+  "homeContinuePractice": "Continue practice",
+  "homeLessonTutor": "{subject} with {professor}",
+  "@homeLessonTutor": {"description": "Subject and professor guiding the Home lesson", "placeholders": {"subject": {"type": "String"}, "professor": {"type": "String"}}},
+  "pathStepPosition": "Step {step} of {total}",
+  "@pathStepPosition": {"description": "Position of the current learning goal along this subject's path", "placeholders": {"step": {"type": "int"}, "total": {"type": "int"}}},
+  "pathAnswerRetry": "Keep practicing how to {skill}.",
+  "@pathAnswerRetry": {"placeholders": {"skill": {"type": "String"}}},
+  "pathAnswerFirst": "You showed you can {skill}. Solve one more example to learn this skill.",
+  "@pathAnswerFirst": {"placeholders": {"skill": {"type": "String"}}},
+  "pathAnswerReview": "You’ve already used this example to practice how to {skill}.",
+  "@pathAnswerReview": {"placeholders": {"skill": {"type": "String"}}},
+    "chapterTitle": "Mini lesson",
+  "@chapterTitle": {
+    "description": "Mini lesson interface label"
+  },
+  "chapterExample": "Worked example",
+  "@chapterExample": {
+    "description": "Mini lesson interface label"
+  },
+  "chapterContinue": "Try another example",
+  "@chapterContinue": {
+    "description": "Mini lesson interface label"
+  },
+  "chapterRead": "Read mini lesson",
+  "@chapterRead": {
+    "description": "Mini lesson interface label"
+  },
+  "chapter_chess_developmentExplanation": "Develop a piece by moving it from its starting square to a useful square.",
+  "@chapter_chess_developmentExplanation": {
+    "description": "Mini lesson explanation for chess development"
+  },
+  "chapter_chess_developmentExample": "A knight can move from g1 to f3, helping control the center.",
+  "@chapter_chess_developmentExample": {
+    "description": "Mini lesson example for chess development"
+  },
+  "chapter_chess_captureExplanation": "A chess piece captures by moving to a square occupied by an opposing piece, following its own movement rules. Pawns capture diagonally.",
+  "@chapter_chess_captureExplanation": {
+    "description": "Mini lesson explanation for chess capture"
+  },
+  "chapter_chess_captureExample": "A white pawn on e4 can capture a black piece on d5.",
+  "@chapter_chess_captureExample": {
+    "description": "Mini lesson example for chess capture"
+  },
+  "chapter_chess_checkExplanation": "A king is in check when an opposing piece attacks its square. The player must respond to the check.",
+  "@chapter_chess_checkExplanation": {
+    "description": "Mini lesson explanation for chess check"
+  },
+  "chapter_chess_checkExample": "A rook on e2 checks a king on e8 if the squares between them are empty.",
+  "@chapter_chess_checkExample": {
+    "description": "Mini lesson example for chess check"
+  },
+  "chapter_chess_evasionExplanation": "Escape check by moving the king, capturing the attacker, or blocking its line of attack when possible.",
+  "@chapter_chess_evasionExplanation": {
+    "description": "Mini lesson explanation for chess evasion"
+  },
+  "chapter_chess_evasionExample": "A rook checks along a file. Moving the king to a safe adjacent square escapes the check.",
+  "@chapter_chess_evasionExample": {
+    "description": "Mini lesson example for chess evasion"
+  },
+  "chapter_damas_quietExplanation": "A quiet move goes to an empty diagonal square without a capture. A capture must be played when one is available.",
+  "@chapter_damas_quietExplanation": {
+    "description": "Mini lesson explanation for damas quiet"
+  },
+  "chapter_damas_quietExample": "With no capture available, a white piece on b3 can move forward to empty a4.",
+  "@chapter_damas_quietExample": {
+    "description": "Mini lesson example for damas quiet"
+  },
+  "chapter_damas_captureExplanation": "A regular piece captures forward by jumping over an opposing piece into an empty square. Captures are required, and pieces are removed after the full turn.",
+  "@chapter_damas_captureExplanation": {
+    "description": "Mini lesson explanation for damas capture"
+  },
+  "chapter_damas_captureExample": "A white piece on b3 can jump over an opponent on c4 to empty d5. If that is the only capture, remove the opponent after the turn.",
+  "@chapter_damas_captureExample": {
+    "description": "Mini lesson example for damas capture"
+  },
+  "chapter_damas_centralExplanation": "A piece near the center often has more diagonal routes than one at the edge.",
+  "@chapter_damas_centralExplanation": {
+    "description": "Mini lesson explanation for damas central"
+  },
+  "chapter_damas_centralExample": "A white piece on d4 can move to empty c5 or e5 when no capture is available.",
+  "@chapter_damas_centralExample": {
+    "description": "Mini lesson example for damas central"
+  },
+  "chapter_damas_promotionExplanation": "An ordinary piece becomes a king when it reaches the farthest row and ends its turn.",
+  "@chapter_damas_promotionExplanation": {
+    "description": "Mini lesson explanation for damas promotion"
+  },
+  "chapter_damas_promotionExample": "With no capture available, a white piece on b7 moves to empty a8 and becomes a king.",
+  "@chapter_damas_promotionExample": {
+    "description": "Mini lesson example for damas promotion"
+  },
+  "chapter_math_additionExplanation": "Addition combines quantities to find a total.",
+  "@chapter_math_additionExplanation": {
+    "description": "Mini lesson explanation for math addition"
+  },
+  "chapter_math_additionExample": "Two apples and three apples make 2 + 3 = 5 apples.",
+  "@chapter_math_additionExample": {
+    "description": "Mini lesson example for math addition"
+  },
+  "chapter_math_subtractionExplanation": "Subtraction finds what remains after taking some away.",
+  "@chapter_math_subtractionExplanation": {
+    "description": "Mini lesson explanation for math subtraction"
+  },
+  "chapter_math_subtractionExample": "Start with 5 apples and take away 2. 5 − 2 = 3.",
+  "@chapter_math_subtractionExample": {
+    "description": "Mini lesson example for math subtraction"
+  },
+  "chapter_math_addition_carryExplanation": "When a column totals ten or more, write the ones and carry the tens to the next column.",
+  "@chapter_math_addition_carryExplanation": {
+    "description": "Mini lesson explanation for math addition carry"
+  },
+  "chapter_math_addition_carryExample": "In 27 + 15, 7 + 5 = 12. Write 2 and carry 1. Then 2 + 1 + 1 = 4, so the answer is 42.",
+  "@chapter_math_addition_carryExample": {
+    "description": "Mini lesson example for math addition carry"
+  },
+  "chapter_math_subtraction_borrowExplanation": "If a digit is too small to subtract from, regroup one ten as ten ones.",
+  "@chapter_math_subtraction_borrowExplanation": {
+    "description": "Mini lesson explanation for math subtraction borrow"
+  },
+  "chapter_math_subtraction_borrowExample": "For 32 − 15, regroup 32 as 2 tens and 12 ones. 12 − 5 = 7 and 2 − 1 = 1, so the answer is 17.",
+  "@chapter_math_subtraction_borrowExample": {
+    "description": "Mini lesson example for math subtraction borrow"
+  },
+  "chapter_math_multiplicationExplanation": "Multiplication finds the total in equal groups.",
+  "@chapter_math_multiplicationExplanation": {
+    "description": "Mini lesson explanation for math multiplication"
+  },
+  "chapter_math_multiplicationExample": "Three groups of 4 stars make 3 × 4 = 12 stars.",
+  "@chapter_math_multiplicationExample": {
+    "description": "Mini lesson example for math multiplication"
+  },
+  "chapter_math_divisionExplanation": "Division can split a total into equal groups.",
+  "@chapter_math_divisionExplanation": {
+    "description": "Mini lesson explanation for math division"
+  },
+  "chapter_math_divisionExample": "Share 12 stars equally among 3 people. 12 ÷ 3 = 4 stars each.",
+  "@chapter_math_divisionExample": {
+    "description": "Mini lesson example for math division"
+  },
+  "chapter_english_english_colorsExplanation": "Color words name what color something is.",
+  "@chapter_english_english_colorsExplanation": {
+    "description": "Mini lesson explanation for english english colors"
+  },
+  "chapter_english_english_colorsExample": "A strawberry is red. If asked its color, answer “red”.",
+  "@chapter_english_english_colorsExample": {
+    "description": "Mini lesson example for english english colors"
+  },
+  "chapter_english_english_animalsExplanation": "Animal words name different living creatures.",
+  "@chapter_english_english_animalsExplanation": {
+    "description": "Mini lesson explanation for english english animals"
+  },
+  "chapter_english_english_animalsExample": "A creature that meows is a cat. Its English name is “cat”.",
+  "@chapter_english_english_animalsExample": {
+    "description": "Mini lesson example for english english animals"
+  },
+  "chapter_english_english_greetingsExplanation": "A greeting is a friendly way to begin speaking to someone.",
+  "@chapter_english_english_greetingsExplanation": {
+    "description": "Mini lesson explanation for english english greetings"
+  },
+  "chapter_english_english_greetingsExample": "When you meet a friend, you can say “Hello!”",
+  "@chapter_english_english_greetingsExample": {
+    "description": "Mini lesson example for english english greetings"
+  },
+  "chapter_english_english_articleExplanation": "Use “a” before a consonant sound and “an” before a vowel sound.",
+  "@chapter_english_english_articleExplanation": {
+    "description": "Mini lesson explanation for english english article"
+  },
+  "chapter_english_english_articleExample": "Say “a cat” but “an apple”.",
+  "@chapter_english_english_articleExample": {
+    "description": "Mini lesson example for english english article"
+  },
+  "chapter_english_english_agreementExplanation": "The verb should agree with its subject.",
+  "@chapter_english_english_agreementExplanation": {
+    "description": "Mini lesson explanation for english english agreement"
+  },
+  "chapter_english_english_agreementExample": "Say “she walks” but “they walk”.",
+  "@chapter_english_english_agreementExample": {
+    "description": "Mini lesson example for english english agreement"
+  },
+  "chapter_english_english_pastExplanation": "The past tense tells about something that already happened. Many verbs add “-ed”.",
+  "@chapter_english_english_pastExplanation": {
+    "description": "Mini lesson explanation for english english past"
+  },
+  "chapter_english_english_pastExample": "“I play today” becomes “I played yesterday”.",
+  "@chapter_english_english_pastExample": {
+    "description": "Mini lesson example for english english past"
+  },
+  "chapter_english_english_politeExplanation": "Polite requests often use “please” and a question.",
+  "@chapter_english_english_politeExplanation": {
+    "description": "Mini lesson explanation for english english polite"
+  },
+  "chapter_english_english_politeExample": "“Could you pass the pencil, please?” is a polite request.",
+  "@chapter_english_english_politeExample": {
+    "description": "Mini lesson example for english english polite"
+  },
+  "chapter_english_english_priceExplanation": "Ask “How much?” to learn a price.",
+  "@chapter_english_english_priceExplanation": {
+    "description": "Mini lesson explanation for english english price"
+  },
+  "chapter_english_english_priceExample": "“How much is the book?” “It is five dollars.”",
+  "@chapter_english_english_priceExample": {
+    "description": "Mini lesson example for english english price"
+  },
+  "chapter_logic_logic_simple_shapesExplanation": "Shapes can be identified by properties such as their sides and corners.",
+  "@chapter_logic_logic_simple_shapesExplanation": {
+    "description": "Mini lesson explanation for logic logic simple shapes"
+  },
+  "chapter_logic_logic_simple_shapesExample": "A triangle has three sides and three corners.",
+  "@chapter_logic_logic_simple_shapesExample": {
+    "description": "Mini lesson example for logic logic simple shapes"
+  },
+  "chapter_logic_logic_before_afterExplanation": "Before means earlier in an order. After means later.",
+  "@chapter_logic_logic_before_afterExplanation": {
+    "description": "Mini lesson explanation for logic logic before after"
+  },
+  "chapter_logic_logic_before_afterExample": "In 1, 2, 3, the number before 2 is 1 and the number after it is 3.",
+  "@chapter_logic_logic_before_afterExample": {
+    "description": "Mini lesson example for logic logic before after"
+  },
+  "chapter_logic_logic_simple_patternsExplanation": "A repeating pattern follows the same sequence again and again.",
+  "@chapter_logic_logic_simple_patternsExplanation": {
+    "description": "Mini lesson explanation for logic logic simple patterns"
+  },
+  "chapter_logic_logic_simple_patternsExample": "In red, blue, red, blue, the next color is red.",
+  "@chapter_logic_logic_simple_patternsExample": {
+    "description": "Mini lesson example for logic logic simple patterns"
+  },
+  "chapter_logic_logic_lettersExplanation": "A letter sequence can follow the order of the alphabet.",
+  "@chapter_logic_logic_lettersExplanation": {
+    "description": "Mini lesson explanation for logic logic letters"
+  },
+  "chapter_logic_logic_lettersExample": "A, B, C are consecutive letters, so D comes next.",
+  "@chapter_logic_logic_lettersExample": {
+    "description": "Mini lesson example for logic logic letters"
+  },
+  "chapter_logic_logic_doublingExplanation": "Doubling means multiplying a number by two.",
+  "@chapter_logic_logic_doublingExplanation": {
+    "description": "Mini lesson explanation for logic logic doubling"
+  },
+  "chapter_logic_logic_doublingExample": "Starting at 3 and doubling gives 3, 6, 12, 24.",
+  "@chapter_logic_logic_doublingExample": {
+    "description": "Mini lesson example for logic logic doubling"
+  },
+  "chapter_logic_logic_patternExplanation": "Look for a rule that connects each item to the next.",
+  "@chapter_logic_logic_patternExplanation": {
+    "description": "Mini lesson explanation for logic logic pattern"
+  },
+  "chapter_logic_logic_patternExample": "In 2, 5, 8, 11, add 3 each time. The next number is 14.",
+  "@chapter_logic_logic_patternExample": {
+    "description": "Mini lesson example for logic logic pattern"
+  },
+  "chapter_logic_logic_conditionalExplanation": "An “if A, then B” rule says B follows whenever A is true.",
+  "@chapter_logic_logic_conditionalExplanation": {
+    "description": "Mini lesson explanation for logic logic conditional"
+  },
+  "chapter_logic_logic_conditionalExample": "If a shape is a square, then it has four sides. This square therefore has four sides.",
+  "@chapter_logic_logic_conditionalExample": {
+    "description": "Mini lesson example for logic logic conditional"
+  },
+  "chapter_logic_logic_converseExplanation": "Reversing an “if A, then B” rule makes its converse. The converse may not be true.",
+  "@chapter_logic_logic_converseExplanation": {
+    "description": "Mini lesson explanation for logic logic converse"
+  },
+  "chapter_logic_logic_converseExample": "All squares have four sides, but a four-sided shape can be a rectangle that is not a square.",
+  "@chapter_logic_logic_converseExample": {
+    "description": "Mini lesson example for logic logic converse"
+  },
+  "chapter_logic_logic_disjunctionExplanation": "In logic, “A or B” is true when at least one is true, including when both are true.",
+  "@chapter_logic_logic_disjunctionExplanation": {
+    "description": "Mini lesson explanation for logic logic disjunction"
+  },
+  "chapter_logic_logic_disjunctionExample": "If a card is red or a circle, a red circle satisfies the rule too.",
+  "@chapter_logic_logic_disjunctionExample": {
+    "description": "Mini lesson example for logic logic disjunction"
+  },
+  "chapter_geography_geography_land_waterExplanation": "Land is solid ground. Oceans, lakes and rivers are water.",
+  "@chapter_geography_geography_land_waterExplanation": {
+    "description": "Mini lesson explanation for geography geography land water"
+  },
+  "chapter_geography_geography_land_waterExample": "An island is land surrounded by water.",
+  "@chapter_geography_geography_land_waterExample": {
+    "description": "Mini lesson example for geography geography land water"
+  },
+  "chapter_geography_geography_map_picturesExplanation": "A map uses symbols to represent real places and features. Check its key to learn their meanings.",
+  "@chapter_geography_geography_map_picturesExplanation": {
+    "description": "Mini lesson explanation for geography geography map pictures"
+  },
+  "chapter_geography_geography_map_picturesExample": "If the key shows a blue line for a river, a blue line on the map marks a river.",
+  "@chapter_geography_geography_map_picturesExample": {
+    "description": "Mini lesson example for geography geography map pictures"
+  },
+  "chapter_geography_geography_near_farExplanation": "Near means a short distance away. Far means a longer distance away.",
+  "@chapter_geography_geography_near_farExplanation": {
+    "description": "Mini lesson explanation for geography geography near far"
+  },
+  "chapter_geography_geography_near_farExample": "If the park is one block away and the lake is ten blocks away, the park is nearer.",
+  "@chapter_geography_geography_near_farExample": {
+    "description": "Mini lesson example for geography geography near far"
+  },
+  "chapter_geography_geography_oceanExplanation": "Oceans are very large bodies of salt water.",
+  "@chapter_geography_geography_oceanExplanation": {
+    "description": "Mini lesson explanation for geography geography ocean"
+  },
+  "chapter_geography_geography_oceanExample": "The Pacific Ocean lies between Asia and the Americas.",
+  "@chapter_geography_geography_oceanExample": {
+    "description": "Mini lesson example for geography geography ocean"
+  },
+  "chapter_geography_geography_capitalExplanation": "A capital is a city where a country’s central government is based.",
+  "@chapter_geography_geography_capitalExplanation": {
+    "description": "Mini lesson explanation for geography geography capital"
+  },
+  "chapter_geography_geography_capitalExample": "Madrid is the capital of Spain.",
+  "@chapter_geography_geography_capitalExample": {
+    "description": "Mini lesson example for geography geography capital"
+  },
+  "chapter_geography_geography_climateExplanation": "Climate describes usual weather patterns in a place over many years.",
+  "@chapter_geography_geography_climateExplanation": {
+    "description": "Mini lesson explanation for geography geography climate"
+  },
+  "chapter_geography_geography_climateExample": "A desert climate is generally dry, with little rainfall over time.",
+  "@chapter_geography_geography_climateExample": {
+    "description": "Mini lesson example for geography geography climate"
+  },
+  "chapter_geography_geography_scaleExplanation": "A map scale relates distance on a map to distance in the real world.",
+  "@chapter_geography_geography_scaleExplanation": {
+    "description": "Mini lesson explanation for geography geography scale"
+  },
+  "chapter_geography_geography_scaleExample": "If 1 cm represents 5 km, then 3 cm represents 15 km.",
+  "@chapter_geography_geography_scaleExample": {
+    "description": "Mini lesson example for geography geography scale"
+  },
+  "chapter_geography_geography_contoursExplanation": "Contour lines join places at the same elevation. Close lines usually mean a steeper slope.",
+  "@chapter_geography_geography_contoursExplanation": {
+    "description": "Mini lesson explanation for geography geography contours"
+  },
+  "chapter_geography_geography_contoursExample": "Two contour lines close together show a steeper hillside than lines far apart on the same map.",
+  "@chapter_geography_geography_contoursExample": {
+    "description": "Mini lesson example for geography geography contours"
+  },
+  "chapter_geography_geography_hemisphereExplanation": "The equator divides Earth into northern and southern hemispheres.",
+  "@chapter_geography_geography_hemisphereExplanation": {
+    "description": "Mini lesson explanation for geography geography hemisphere"
+  },
+  "chapter_geography_geography_hemisphereExample": "Spain is north of the equator, in the Northern Hemisphere.",
+  "@chapter_geography_geography_hemisphereExample": {
+    "description": "Mini lesson example for geography geography hemisphere"
+  },
+  "chapter_physics_physics_push_pullExplanation": "A push or a pull is a force that can change an object’s motion.",
+  "@chapter_physics_physics_push_pullExplanation": {
+    "description": "Mini lesson explanation for physics physics push pull"
+  },
+  "chapter_physics_physics_push_pullExample": "Push a door away to open it, or pull it toward you if it opens that way.",
+  "@chapter_physics_physics_push_pullExample": {
+    "description": "Mini lesson example for physics physics push pull"
+  },
+  "chapter_physics_physics_fallingExplanation": "Gravity pulls objects toward Earth.",
+  "@chapter_physics_physics_fallingExplanation": {
+    "description": "Mini lesson explanation for physics physics falling"
+  },
+  "chapter_physics_physics_fallingExample": "A dropped ball falls toward the ground.",
+  "@chapter_physics_physics_fallingExample": {
+    "description": "Mini lesson example for physics physics falling"
+  },
+  "chapter_physics_physics_motionExplanation": "Something is moving when its position changes over time compared with a reference point.",
+  "@chapter_physics_physics_motionExplanation": {
+    "description": "Mini lesson explanation for physics physics motion"
+  },
+  "chapter_physics_physics_motionExample": "A rolling ball changes its position relative to a chair.",
+  "@chapter_physics_physics_motionExample": {
+    "description": "Mini lesson example for physics physics motion"
+  },
+  "chapter_physics_physics_force_unitExplanation": "Force is a push or pull measured in newtons, written N.",
+  "@chapter_physics_physics_force_unitExplanation": {
+    "description": "Mini lesson explanation for physics physics force unit"
+  },
+  "chapter_physics_physics_force_unitExample": "A scale shows a 5 N pull. That means the force is five newtons.",
+  "@chapter_physics_physics_force_unitExample": {
+    "description": "Mini lesson example for physics physics force unit"
+  },
+  "chapter_physics_physics_speedExplanation": "Speed is distance traveled divided by time taken.",
+  "@chapter_physics_physics_speedExplanation": {
+    "description": "Mini lesson explanation for physics physics speed"
+  },
+  "chapter_physics_physics_speedExample": "Traveling 12 meters in 3 seconds gives a speed of 4 meters per second.",
+  "@chapter_physics_physics_speedExample": {
+    "description": "Mini lesson example for physics physics speed"
+  },
+  "chapter_physics_physics_inertiaExplanation": "Inertia is an object’s tendency to resist changes in its motion.",
+  "@chapter_physics_physics_inertiaExplanation": {
+    "description": "Mini lesson explanation for physics physics inertia"
+  },
+  "chapter_physics_physics_inertiaExample": "When a moving bus stops suddenly, a passenger keeps moving forward until another force slows them.",
+  "@chapter_physics_physics_inertiaExample": {
+    "description": "Mini lesson example for physics physics inertia"
+  },
+  "chapter_physics_physics_net_forceExplanation": "Net force is the combined effect of all forces, including their directions.",
+  "@chapter_physics_physics_net_forceExplanation": {
+    "description": "Mini lesson explanation for physics physics net force"
+  },
+  "chapter_physics_physics_net_forceExample": "A 5 N push right and a 2 N push left give a net force of 3 N right.",
+  "@chapter_physics_physics_net_forceExample": {
+    "description": "Mini lesson example for physics physics net force"
+  },
+  "chapter_physics_physics_velocityExplanation": "Velocity describes speed and direction together.",
+  "@chapter_physics_physics_velocityExplanation": {
+    "description": "Mini lesson explanation for physics physics velocity"
+  },
+  "chapter_physics_physics_velocityExample": "A bicycle moving at 5 meters per second east has a velocity of 5 m/s east.",
+  "@chapter_physics_physics_velocityExample": {
+    "description": "Mini lesson example for physics physics velocity"
+  },
+  "chapter_physics_physics_conductionExplanation": "Conduction transfers heat through contact between materials or particles.",
+  "@chapter_physics_physics_conductionExplanation": {
+    "description": "Mini lesson explanation for physics physics conduction"
+  },
+  "chapter_physics_physics_conductionExample": "A metal spoon in hot soup warms as heat travels through the spoon.",
+  "@chapter_physics_physics_conductionExample": {
+    "description": "Mini lesson example for physics physics conduction"
+  },
+  "chessGeometryKnight": "A knight moves two squares in one direction and one perpendicular, and can jump over pieces.",
+  "chessGeometryBishop": "A bishop moves diagonally and cannot jump over pieces.",
+  "chessGeometryRook": "A rook moves along a rank or file and cannot jump over pieces.",
+  "chessGeometryQueen": "A queen moves along a rank, file, or diagonal and cannot jump over pieces.",
+  "chessGeometryKing": "A king moves one square in any direction; castling has additional rules.",
+  "chessGeometrySquares": "From {source}, its geometric destinations on an otherwise empty board are: {destinations}. Occupied squares, check and other rules determine which moves are legal.",
+  "@chessGeometrySquares": { "placeholders": { "source": { "type": "String" }, "destinations": { "type": "String" } } },
+  "chessGeometryTargetYes": "From {source} to {target} matches that movement pattern.",
+  "@chessGeometryTargetYes": { "placeholders": { "source": { "type": "String" }, "target": { "type": "String" } } },
+  "chessGeometryTargetNo": "From {source} to {target} does not match that movement pattern.",
+  "@chessGeometryTargetNo": { "placeholders": { "source": { "type": "String" }, "target": { "type": "String" } } },
+  "chessLegalNeedPosition": "I need the board position and side to move to determine legal moves.",
+  "chessLegalWrongPiece": "The named piece is not on {source}, or it is not that side's turn.",
+  "@chessLegalWrongPiece": { "placeholders": { "source": { "type": "String" } } },
+  "chessLegalNone": "There are no legal moves from {source} in this position.",
+  "@chessLegalNone": { "placeholders": { "source": { "type": "String" } } },
+  "chessLegalDestinations": "Legal destinations from {source} in this position: {destinations}.",
+  "@chessLegalDestinations": { "placeholders": { "source": { "type": "String" }, "destinations": { "type": "String" } } },
+  "chessLegalTargetYes": "The move from {source} to {target} is legal in this position.",
+  "@chessLegalTargetYes": { "placeholders": { "source": { "type": "String" }, "target": { "type": "String" } } },
+  "chessLegalTargetNo": "The move from {source} to {target} is not legal in this position.",
+  "@chessLegalTargetNo": { "placeholders": { "source": { "type": "String" }, "target": { "type": "String" } } }
+}

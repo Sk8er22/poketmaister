@@ -1,0 +1,17 @@
+{
+  "name": "poketmaister-local-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild adapter.js --bundle --platform=browser --format=iife --target=chrome139 --minify --outfile=../../web/poketmaister_local_ai.js",
+    "test": "node --test adapter.test.js"
+  },
+  "dependencies": {
+    "@firebase/ai": "3.1.0",
+    "@firebase/app": "0.16.7",
+    "@firebase/app-check": "0.13.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

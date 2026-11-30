@@ -1,0 +1,117 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "org.jetbrains.kotlin.plugin.serialization"
+    id "com.google.devtools.ksp"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+// Release signing
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("private/keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+    project.logger.info('Signing loaded from local file')
+} else if (System.getenv('KEYSTORE_FILE') != null) {
+    keystoreProperties.setProperty('keystoreFile', System.getenv('KEYSTORE_FILE'))
+    keystoreProperties.setProperty('keystorePassword', System.getenv('KEYSTORE_PASSWORD'))
+    keystoreProperties.setProperty('keyAlias', System.getenv('KEY_ALIAS'))
+    keystoreProperties.setProperty('keyPassword', System.getenv('KEY_PASSWORD'))
+    project.logger.info('Signing loaded from env variables')
+} else {
+    project.logger.info('No release signing available')
+}
+
+android {
+    namespace "org.example.poketmaister"
+    compileSdkVersion flutter.compileSdkVersion
+    ndkVersion flutter.ndkVersion
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+
+    lint {
+        disable 'InvalidPackage'
+    }
+
+    defaultConfig {
+        applicationId "org.example.poketmaister"
+        minSdkVersion 26
+        targetSdkVersion 35
+        versionCode flutter.versionCode
+        versionName flutter.versionName
+
+    }
+
+    signingConfigs {
+        if (keystoreProperties["keystoreFile"] != null) {
+            release {
+                storeFile file(keystoreProperties['keystoreFile'])
+                storePassword keystoreProperties['keystorePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+        if (keystoreProperties["keystoreFile"] != null) {
+            release {
+                minifyEnabled true
+                shrinkResources true
+                proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+                // multiDexKeepFile file('multidex-config.txt')
+                signingConfig signingConfigs.release
+
+            }
+        }
+    }
+
+    // Environments
+    flavorDimensions "app"
+    productFlavors {
+        qa {
+            dimension "app"
+            manifestPlaceholders.applicationLabel = "Poketmaister QA"
+
+            applicationIdSuffix ".qa"
+        }
+        production {
+            dimension "app"
+            manifestPlaceholders.applicationLabel = "Poketmaister"
+
+        }
+    }
+    buildFeatures { buildConfig = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_17
+    }
+}
+
+flutter {
+    source '../..'
+}
+
+dependencies {
+    implementation("com.google.firebase:firebase-ai:18.2.0")
+    implementation("com.google.firebase:firebase-ai-ondevice:16.0.0-beta08")
+    ksp("com.google.firebase:firebase-ai-ksp-processor:17.0.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
+    implementation("com.google.firebase:firebase-appcheck-playintegrity:20.1.0")
+    debugImplementation("com.google.firebase:firebase-appcheck-debug:20.1.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    implementation("androidx.core:core-ktx:1.15.0")
+    // APIs for SplashScreen, including compatibility helpers on devices prior Android 12
+    implementation("androidx.core:core-splashscreen:1.2.0")
+    testImplementation("junit:junit:4.13.2")
+}

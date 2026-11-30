@@ -1,0 +1,1 @@
+void setBrowserAppearance(String _) {}
