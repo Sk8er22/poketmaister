@@ -27,7 +27,7 @@ bool _isPresentationTransportImport(String uri) =>
     uri.startsWith('package:dio/') || uri.endsWith('_api_model.dart');
 
 void main() {
-  test('Poketmaister data and presentation respect layer boundaries', () {
+  test('Pocketmaister data and presentation respect layer boundaries', () {
     final data = [
       for (final module in ['access', 'chess', 'coach', 'studio'])
         ..._dartFiles('lib/data/$module'),

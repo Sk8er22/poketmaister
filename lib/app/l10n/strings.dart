@@ -103,7 +103,7 @@ abstract class Strings {
   /// Title shown in the app bar of the main screen
   ///
   /// In en, this message translates to:
-  /// **'Poketmaister'**
+  /// **'Pocketmaister'**
   String get appTitle;
 
   /// Label of the bottom navigation tab that shows the articles list
@@ -127,7 +127,7 @@ abstract class Strings {
   /// Description for the app update dialog
   ///
   /// In en, this message translates to:
-  /// **'A new version of Poketmaister is available. Please update now.'**
+  /// **'A new version of Pocketmaister is available. Please update now.'**
   String get dialogAppUpdateDescription;
 
   /// Button to confirm the app update
@@ -277,7 +277,7 @@ abstract class Strings {
   /// No description provided for @poketmaister.
   ///
   /// In en, this message translates to:
-  /// **'Poketmaister'**
+  /// **'Pocketmaister'**
   String get poketmaister;
 
   /// No description provided for @welcomeTitle.
@@ -289,7 +289,7 @@ abstract class Strings {
   /// No description provided for @welcomeBody.
   ///
   /// In en, this message translates to:
-  /// **'Meet Poketmaister, your tiny guide to big ideas.'**
+  /// **'Meet Pocketmaister, your tiny guide to big ideas.'**
   String get welcomeBody;
 
   /// No description provided for @signIn.

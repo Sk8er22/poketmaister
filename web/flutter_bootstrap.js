@@ -25,7 +25,7 @@ if (offlineBuild && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register(
     new URL('poketmaister-worker.js', document.baseURI),
     { updateViaCache: 'none' },
-  ).catch((error) => console.warn('Could not prepare Poketmaister for offline use.', error));
+  ).catch((error) => console.warn('Could not prepare Pocketmaister for offline use.', error));
 }
 
 _flutter.loader.load({
