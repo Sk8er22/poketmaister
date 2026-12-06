@@ -1,34 +1,20 @@
-POKETMAISTER
-============
-
-Poketmaister offers free guided practice for families in communities with
-limited access to tutors. It combines activities and progress tracking across
-chess, checkers, maths, English, logic, geography and physics. The optional
-on-device tutor depends on device and model availability; not every device can
-run it. Progress is stored locally per account. Firebase Authentication is
-required to sign in.
-
-Public demo: https://poketmaister.com/
-Fallback: https://poketmaister.netlify.app/
-
-The source is provided under Apache-2.0. See LICENSE and NOTICE for project and
-upstream template terms. Font licenses are in assets/fonts. Other dependencies
-retain their own licenses. Firebase and the on-device model may have additional
-terms, eligibility, region and setup requirements: verify those for your use.
-
-DEVELOPMENT
-===========
+Run Pocketmaister locally
+=========================
 
 Install FVM, Flutter 3.50.0, Node.js, platform tooling and CocoaPods for Apple
 platforms. Use your own Firebase project. This repository intentionally does
 not contain project configuration, credentials or signing identities.
+
+.. code-block:: sh
 
     fvm flutter --version
     fvm flutter pub get --enforce-lockfile
     fvm flutter gen-l10n
 
 Generated Dart sources needed by the current tree are included. To regenerate
-serialization, routing and database sources after changes, run:
+serialization, routing and database sources after changes:
+
+.. code-block:: sh
 
     fvm dart run build_runner build --delete-conflicting-outputs
 
@@ -61,7 +47,9 @@ hardware; browser availability requires a supported browser and device. The
 model may require a separate download. Practice is still available when it is
 unavailable.
 
-Example local commands (replace the private path with your own file):
+Run Chrome or a QA device with your own private file.
+
+.. code-block:: sh
 
     fvm flutter run -t lib/main.dart -d chrome --dart-define-from-file=/path/to/private-defines.json
     fvm flutter run -t lib/main.dart --flavor qa -d <device-id> --dart-define-from-file=/path/to/private-defines.json
@@ -70,11 +58,13 @@ For iOS use scheme QA and configure its signing and OAuth build settings. The
 Android and iOS release signing configuration belongs on your own machine or
 CI and is not included here.
 
-OFFLINE WEB BUILD
-=================
+Offline web build
+-----------------
 
 The checked-in web adapter is produced from tool/web_ai and pinned by its npm
 lockfile. To reproduce it and create the offline-ready web output:
+
+.. code-block:: sh
 
     cd tool/web_ai
     npm ci
@@ -88,8 +78,10 @@ must load the app online once to populate its cache. Firebase sign-in and any
 initial model download still require connectivity. A plain flutter build web
 alone does not perform the offline preparation step.
 
-CHECKS
-======
+Checks
+------
+
+.. code-block:: sh
 
     fvm flutter test
     fvm flutter analyze

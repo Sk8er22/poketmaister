@@ -12,7 +12,7 @@ class StringsEn extends Strings {
   StringsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Poketmaister';
+  String get appTitle => 'Pocketmaister';
 
   @override
   String get bottomNavigationArticles => 'Articles';
@@ -25,7 +25,7 @@ class StringsEn extends Strings {
 
   @override
   String get dialogAppUpdateDescription =>
-      'A new version of Poketmaister is available. Please update now.';
+      'A new version of Pocketmaister is available. Please update now.';
 
   @override
   String get dialogAppUpdateConfirmationButton => 'Update';
@@ -109,13 +109,13 @@ class StringsEn extends Strings {
   String get webViewOpenInNewTabButton => 'Open in a new tab';
 
   @override
-  String get poketmaister => 'Poketmaister';
+  String get poketmaister => 'Pocketmaister';
 
   @override
   String get welcomeTitle => 'Your next move starts here';
 
   @override
-  String get welcomeBody => 'Meet Poketmaister, your tiny guide to big ideas.';
+  String get welcomeBody => 'Meet Pocketmaister, your tiny guide to big ideas.';
 
   @override
   String get signIn => 'Sign in';

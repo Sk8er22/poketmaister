@@ -69,11 +69,11 @@ function worker(id, bodies, served = bodies, workerScope = scope) {
 }
 
 test('serves the installed app offline without intercepting unrelated requests', async () => {
-  const app = worker('current', { 'index.html': 'Poketmaister', 'main.dart.js': 'game' });
+  const app = worker('current', { 'index.html': 'Pocketmaister', 'main.dart.js': 'game' });
   await app.lifecycle('install');
   await app.lifecycle('activate');
   app.goOffline();
-  assert.equal(await (await app.request('?review=1', { mode: 'navigate' })).text(), 'Poketmaister');
+  assert.equal(await (await app.request('?review=1', { mode: 'navigate' })).text(), 'Pocketmaister');
   assert.equal(await (await app.request('main.dart.js')).text(), 'game');
   assert.equal(app.sent.length, 2);
   assert.equal(app.sent[0].options.credentials, 'omit');
@@ -132,7 +132,7 @@ test('loopback retains only the current and most recent previous scoped release'
 });
 
 test('activation removes old caches belonging to the current scope only', async () => {
-  const app = worker('current', { 'index.html': 'Poketmaister' });
+  const app = worker('current', { 'index.html': 'Pocketmaister' });
   const old = 'poketmaister-offline:/poketmaister/:old';
   const other = 'poketmaister-offline:/other/:old';
   app.stored.set(old, new Map());

@@ -1,5 +1,5 @@
 {
-  "appTitle": "Poketmaister",
+  "appTitle": "Pocketmaister",
   "@appTitle": {
     "description": "Title shown in the app bar of the main screen"
   },
@@ -15,7 +15,7 @@
   "@dialogAppUpdateTitle": {
     "description": "Title for the app update dialog"
   },
-  "dialogAppUpdateDescription": "A new version of Poketmaister is available. Please update now.",
+  "dialogAppUpdateDescription": "A new version of Pocketmaister is available. Please update now.",
   "@dialogAppUpdateDescription": {
     "description": "Description for the app update dialog"
   },
@@ -115,9 +115,9 @@
   "@webViewOpenInNewTabButton": {
     "description": "Button shown on web, where web pages cannot be embedded in the app, to open the page in a new browser tab"
   },
-  "poketmaister": "Poketmaister",
+  "poketmaister": "Pocketmaister",
   "welcomeTitle": "Your next move starts here",
-  "welcomeBody": "Meet Poketmaister, your tiny guide to big ideas.",
+  "welcomeBody": "Meet Pocketmaister, your tiny guide to big ideas.",
   "signIn": "Sign in",
   "createAccount": "Create account",
   "username": "Username",

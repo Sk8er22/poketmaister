@@ -1547,7 +1547,7 @@ class LocalCoach {
       final help = _homeHelpQuestion.hasMatch(request);
       final json = await _ask(
         system:
-            'You are Poketmaister, a friendly tutor. This Home lesson can only return a text reply. '
+            'You are Pocketmaister, a friendly tutor. This Home lesson can only return a text reply. '
             'Home displays that reply in a chat bubble. You cannot see a board, grade an unseen answer or change settings in this lesson. '
             'Answer latestRequest directly. Use earlierLesson only to resolve '
             'references or continue the same lesson. When the subject changes, '
@@ -1574,7 +1574,7 @@ class LocalCoach {
     final json = await _ask(
       system:
           '''
-You are Poketmaister, a friendly professor who personalizes the home screen.
+You are Pocketmaister, a friendly professor who personalizes the home screen.
 Apply the current request. Return reply and only the fields listed in editable.
 The name is the app bar display name.
 When tiles is editable, return only the requested card operations. Each has
