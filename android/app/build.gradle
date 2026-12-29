@@ -60,14 +60,12 @@ android {
             minifyEnabled false
             signingConfig signingConfigs.debug
         }
-        if (keystoreProperties["keystoreFile"] != null) {
-            release {
-                minifyEnabled true
-                shrinkResources true
-                proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-                // multiDexKeepFile file('multidex-config.txt')
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            if (keystoreProperties["keystoreFile"] != null) {
                 signingConfig signingConfigs.release
-
             }
         }
     }
