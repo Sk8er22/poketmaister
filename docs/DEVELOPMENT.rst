@@ -1,13 +1,15 @@
 Run Pocketmaister locally
 =========================
 
-Install FVM, Flutter 3.50.0, Node.js, platform tooling and CocoaPods for Apple
-platforms. Use your own Firebase project. This repository intentionally does
+Use FVM with the preinstalled ``custom_internal-flutter`` SDK, Node.js,
+platform tooling and CocoaPods for Apple platforms. The SDK check expects
+revision ``d5d49f12ea70fea14f5ee406bedd24d6c22801ca`` and Dart 3.14.4.
+Use your own Firebase project. This repository intentionally does
 not contain project configuration, credentials or signing identities.
 
 .. code-block:: sh
 
-    fvm flutter --version
+    fvm flutter --version --machine | node tool/verify_sdk.mjs
     fvm flutter pub get --enforce-lockfile
     fvm flutter gen-l10n
 
@@ -58,6 +60,44 @@ For iOS use scheme QA and configure its signing and OAuth build settings. The
 Android and iOS release signing configuration belongs on your own machine or
 CI and is not included here.
 
+Production builds and CI
+------------------------
+
+Use ``lib/main_prod.dart`` for the production entry. It delegates to the same
+studio startup as ``lib/main.dart``. Android names the flavor ``production``
+and iOS names the scheme ``Production``. The debug bundle below checks Dart
+and assets only. It does not run Gradle, select a flavor or sign an app.
+
+.. code-block:: sh
+
+    fvm flutter build bundle --debug --no-pub -t lib/main_prod.dart
+
+Resolve packages once per checkout before running checks and builds with
+``--no-pub``. Reuse Pub and npm download caches on trusted runners. Key them
+by OS, architecture, toolchain revision and the corresponding lockfile.
+Run ``npm ci`` once in ``tool/web_ai`` for both the adapter tests and build.
+Keep generated outputs, ``.dart_tool``, ``node_modules``, DerivedData and
+signing files out of shared caches.
+
+Gradle reuses cacheable task outputs locally. Keep the Gradle wrapper and
+dependency caches scoped to the runner and compatible JDK and Gradle versions.
+Both Android release flavors use optimized R8 defaults and resource shrinking
+even without local signing material. Check release behavior on a configured
+native host before distribution. Xcode compilation caching is enabled for
+iOS Production and macOS where supported. Reuse the per-user SwiftPM
+repository cache and keep checkouts local to each workspace.
+
+Launch and links
+----------------
+
+Production registers the coach and opens the studio through the access screen.
+The template router, its pending-link manager and the Branch session are
+outside this startup path. Android declares a launcher, and the Apple URL
+scheme handles Google sign-in. Web redirects retain paths on the canonical
+host. They provide no native app association or deferred install attribution.
+Enabling either requires registered domains, a provider configuration and
+a defined destination after sign-in.
+
 Offline web build
 -----------------
 
@@ -81,12 +121,15 @@ alone does not perform the offline preparation step.
 Checks
 ------
 
+Use the same adapter installation as the offline build. For a checks-only
+checkout, run ``npm ci`` in ``tool/web_ai`` first.
+
 .. code-block:: sh
 
-    fvm flutter test
-    fvm flutter analyze
-    node --test tool/web_offline/*.test.mjs
-    cd tool/web_ai && npm ci && npm test
+    fvm flutter test --no-pub
+    fvm flutter analyze --no-pub
+    node --test tool/production.test.mjs tool/web_offline/*.test.mjs
+    cd tool/web_ai && npm test
 
 A successful test suite does not establish device model availability, store
 signing, OAuth provider setup, or production readiness. Validate those on your

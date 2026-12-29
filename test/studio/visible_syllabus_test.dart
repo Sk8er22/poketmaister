@@ -87,7 +87,7 @@ void main() {
     },
     timeout: const Timeout(Duration(seconds: 40)),
   );
-  testWidgets('narrow Home resumes the selected lesson across both views', (
+  testWidgets('resumed lesson survives live resize and view changes', (
     tester,
   ) async {
     await tester.binding.setSurfaceSize(const Size(360, 740));
@@ -143,9 +143,25 @@ void main() {
     await tester.pumpAndSettle();
     expect(workspace.topic, KnowledgeTopic.math);
     final problem = workspace.math.problem.expression;
+    final home = find.byKey(const ValueKey('session-home'));
     final switchView = find.byKey(const ValueKey('session-presentation'));
+    double rowGap() => tester.getCenter(switchView).dy - tester.getCenter(home).dy;
+    expect(rowGap(), greaterThan(20));
+    await tester.binding.setSurfaceSize(const Size(1200, 800));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(workspace.screen, StudioScreen.board);
+    expect(workspace.math.problem.expression, problem);
+    expect(rowGap(), closeTo(0, 1));
     await tester.tap(switchView);
     await tester.pumpAndSettle();
+    expect(workspace.screen, StudioScreen.chat);
+    expect(workspace.math.problem.expression, problem);
+    await tester.binding.setSurfaceSize(const Size(360, 740));
+    await tester.pumpAndSettle();
+    expect(rowGap(), greaterThan(20));
+    expect(tester.takeException(), isNull);
+    expect(workspace.topic, KnowledgeTopic.math);
     expect(workspace.screen, StudioScreen.chat);
     expect(workspace.math.problem.expression, problem);
     await tester.tap(switchView);
